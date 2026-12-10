@@ -1,41 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 202 58" width="202" height="58" role="img" aria-label="LinkedIn — Prakhar Dubey">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 293 74" width="293" height="74" role="img" aria-label="LinkedIn — Prakhar Dubey">
   <defs>
-    <clipPath id="pill-clip-linkedin">
-      <rect x="4" y="4" width="194" height="50" rx="15"/>
+    <clipPath id="dock-clip-linkedin">
+      <rect x="8" y="6" width="277" height="60" rx="17"/>
     </clipPath>
-    <filter id="pill-shadow-linkedin" x="-10%" y="-20%" width="120%" height="150%">
-      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000000" flood-opacity="0.42"/>
+    <filter id="dock-shadow-linkedin" x="-8%" y="-16%" width="116%" height="145%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#000000" flood-opacity="0.42"/>
     </filter>
-    <filter id="pill-blur-linkedin" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="16"/>
+    <filter id="dock-blur-linkedin" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="20"/>
     </filter>
-    <linearGradient id="pill-bg-linkedin" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1B2434" stop-opacity="0.82"/>
+    <linearGradient id="dock-bg-linkedin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A2333" stop-opacity="0.82"/>
       <stop offset="100%" stop-color="#131924" stop-opacity="0.78"/>
     </linearGradient>
-    <linearGradient id="pill-border-linkedin" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="dock-border-linkedin" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#94A3B8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#94A3B8" stop-opacity="0.16"/>
     </linearGradient>
   </defs>
 
-  <g filter="url(#pill-shadow-linkedin)">
-    <rect x="4" y="4" width="194" height="50" rx="15" fill="#131924" fill-opacity="0.35"/>
+  <g filter="url(#dock-shadow-linkedin)">
+    <rect x="8" y="6" width="277" height="60" rx="17" fill="#131924" fill-opacity="0.35"/>
   </g>
-  <g clip-path="url(#pill-clip-linkedin)">
-    <g filter="url(#pill-blur-linkedin)">
-      <circle cx="38" cy="24" r="34" fill="#2B3F66" opacity="0.75"/>
-      <circle cx="170" cy="40" r="28" fill="#222C3C" opacity="0.65"/>
+  <g clip-path="url(#dock-clip-linkedin)">
+    <g filter="url(#dock-blur-linkedin)">
+      <circle cx="48" cy="34" r="42" fill="#1F443D" opacity="0.78"/>
+      <circle cx="242" cy="48" r="36" fill="#222D3E" opacity="0.65"/>
     </g>
-    <rect x="4" y="4" width="194" height="50" rx="15" fill="url(#pill-bg-linkedin)"/>
+    <rect x="8" y="6" width="277" height="60" rx="17" fill="url(#dock-bg-linkedin)"/>
+    <line x1="24" y1="7" x2="269" y2="7" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="1"/>
     
-              <g transform="translate(24, 29)">
-                <rect x="-11" y="-11" width="22" height="22" rx="7" fill="#24324D" stroke="#89A3D6" stroke-opacity="0.55" stroke-width="1.1"/>
-                <text x="0" y="4.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#89A3D6">in</text>
+              <g transform="translate(36, 37)">
+                <rect x="-18" y="-18" width="36" height="36" rx="11" fill="#1C3731" stroke="#467267" stroke-opacity="0.7" stroke-width="1"/>
+                <rect x="-12" y="-12" width="24" height="24" rx="7" fill="#3B4B66" fill-opacity="0.9" stroke="#FFFFFF" stroke-width="0.9"/>
+                <text x="0" y="4.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#76AA9E">in</text>
               </g>
-    <text x="45" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F1F5F9">LinkedIn</text>
-    <text x="45" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#9BA8BC">Prakhar Dubey</text>
-    <path d="M 179 24 L 184 29 L 179 34" fill="none" stroke="#728299" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <rect x="4.6" y="4.6" width="192.8" height="48.8" rx="14.4" fill="none" stroke="url(#pill-border-linkedin)" stroke-width="1.2"/>
+    <text x="64" y="33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F1F5F9">LinkedIn</text>
+    <text x="64" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#9BA8BC">Prakhar Dubey</text>
+    <text x="271" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#76AA9E">↗</text>
+    <rect x="8.6" y="6.6" width="275.8" height="58.8" rx="16.4" fill="none" stroke="url(#dock-border-linkedin)" stroke-width="1.2"/>
   </g>
 </svg>

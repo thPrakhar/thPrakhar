@@ -1,50 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 74" width="880" height="74" role="img" aria-label="Prakhar Dubey — VIT-AP CS Undergrad">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 72" width="880" height="72" role="img" aria-label="Prakhar Dubey — VIT-AP CS Undergrad">
   <defs>
     <clipPath id="ft-clip">
-      <rect x="16" y="6" width="848" height="58" rx="18"/>
+      <rect x="8" y="6" width="864" height="56" rx="18"/>
     </clipPath>
-    <filter id="ft-shadow" x="-6%" y="-20%" width="112%" height="150%">
-      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#1E293B" flood-opacity="0.10"/>
+    <filter id="ft-shadow" x="-6%" y="-18%" width="112%" height="146%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.09"/>
     </filter>
     <filter id="ft-blur" x="-30%" y="-60%" width="160%" height="220%">
       <feGaussianBlur stdDeviation="20"/>
     </filter>
     <linearGradient id="ft-glass" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.78"/>
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.80"/>
       <stop offset="100%" stop-color="#F3F6FA" stop-opacity="0.76"/>
     </linearGradient>
     <linearGradient id="ft-border" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0.65"/>
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0.68"/>
     </linearGradient>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
       .mono { font-family: 'SF Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-      @keyframes waveDrift {
-        0% { stroke-dashoffset: 180; }
-        100% { stroke-dashoffset: 0; }
-      }
+      @keyframes waveDrift { 0% { stroke-dashoffset: 180; } 100% { stroke-dashoffset: 0; } }
       .ft-wave { stroke-dasharray: 90 90; animation: waveDrift 6s linear infinite; }
     </style>
   </defs>
 
   <g filter="url(#ft-shadow)">
-    <rect x="16" y="6" width="848" height="58" rx="18" fill="#F3F6FA" fill-opacity="0.35"/>
+    <rect x="8" y="6" width="864" height="56" rx="18" fill="#F3F6FA" fill-opacity="0.35"/>
   </g>
   <g clip-path="url(#ft-clip)">
     <g filter="url(#ft-blur)">
-      <circle cx="140" cy="35" r="60" fill="#BAD5CE" opacity="0.65"/>
-      <circle cx="720" cy="35" r="60" fill="#B7C8E8" opacity="0.65"/>
+      <circle cx="140" cy="34" r="62" fill="#B4D4CC" opacity="0.68"/>
+      <circle cx="740" cy="34" r="62" fill="#B5C7E8" opacity="0.68"/>
     </g>
-    <rect x="16" y="6" width="848" height="58" rx="18" fill="url(#ft-glass)"/>
+    <rect x="8" y="6" width="864" height="56" rx="18" fill="url(#ft-glass)"/>
+    <path d="M 32 34 Q 46 21, 60 34 T 88 34" fill="none" stroke="#CBD5E1" stroke-opacity="0.45" stroke-width="1.5"/>
+    <path class="ft-wave" d="M 32 34 Q 46 21, 60 34 T 88 34" fill="none" stroke="#3B6E62" stroke-width="1.7" stroke-linecap="round"/>
 
-    <!-- Subtle Animated Mineral Sine Trace -->
-    <path d="M 38 35 Q 52 22, 66 35 T 94 35" fill="none" stroke="#CBD5E1" stroke-opacity="0.45" stroke-width="1.5"/>
-    <path class="ft-wave" d="M 38 35 Q 52 22, 66 35 T 94 35" fill="none" stroke="#3E7065" stroke-width="1.7" stroke-linecap="round"/>
+    <text x="106" y="38.5" class="sans" font-size="12.5" font-weight="500" fill="#475569">Open to collaborating on AI/ML, computer vision &amp; real-time engineering systems.</text>
+    <text x="846" y="38.5" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#64748B">thPrakhar · 2026</text>
 
-    <text x="112" y="39" class="sans" font-size="12.5" font-weight="500" fill="#475569">Open to collaborating on AI/ML, computer vision &amp; real-time engineering systems.</text>
-    <text x="838" y="39" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#64748B">thPrakhar · 2026</text>
-
-    <rect x="16.6" y="6.6" width="846.8" height="56.8" rx="17.4" fill="none" stroke="url(#ft-border)" stroke-width="1.2"/>
+    <rect x="8.6" y="6.6" width="862.8" height="54.8" rx="17.4" fill="none" stroke="url(#ft-border)" stroke-width="1.2"/>
   </g>
 </svg>

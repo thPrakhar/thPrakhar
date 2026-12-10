@@ -1,116 +1,108 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 256" width="880" height="256" role="img" aria-label="Technical Stack and Engineering Disciplines">
   <defs>
     <clipPath id="st-clip">
-      <rect x="16" y="10" width="848" height="234" rx="24"/>
+      <rect x="8" y="8" width="864" height="238" rx="24"/>
     </clipPath>
-    <filter id="st-shadow" x="-8%" y="-12%" width="116%" height="132%">
-      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.42"/>
+    <filter id="st-shadow" x="-6%" y="-10%" width="112%" height="128%">
+      <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#000000" flood-opacity="0.42"/>
     </filter>
     <filter id="st-blur" x="-30%" y="-30%" width="160%" height="160%">
       <feGaussianBlur stdDeviation="32"/>
     </filter>
     <linearGradient id="st-glass" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1B2434" stop-opacity="0.80"/>
+      <stop offset="0%" stop-color="#1A2333" stop-opacity="0.82"/>
       <stop offset="100%" stop-color="#131924" stop-opacity="0.78"/>
     </linearGradient>
     <linearGradient id="st-inner" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#242F42" stop-opacity="0.70"/>
-      <stop offset="100%" stop-color="#171F2E" stop-opacity="0.58"/>
+      <stop offset="0%" stop-color="#243044" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#171F2E" stop-opacity="0.60"/>
     </linearGradient>
     <linearGradient id="st-border" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.24"/>
-      <stop offset="50%" stop-color="#94A3B8" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="50%" stop-color="#94A3B8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.07"/>
     </linearGradient>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
-      @keyframes lev1 { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
-      @keyframes lev2 { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
-      @keyframes lev3 { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
-      .ico-1 { animation: lev1 6s ease-in-out infinite; }
-      .ico-2 { animation: lev2 6s ease-in-out -2s infinite; }
-      .ico-3 { animation: lev3 6s ease-in-out -4s infinite; }
+      @keyframes lev { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+      .ico-1 { animation: lev 6s ease-in-out infinite; }
+      .ico-2 { animation: lev 6s ease-in-out -2s infinite; }
+      .ico-3 { animation: lev 6s ease-in-out -4s infinite; }
     </style>
   </defs>
 
   <g filter="url(#st-shadow)">
-    <rect x="16" y="10" width="848" height="234" rx="24" fill="#131924" fill-opacity="0.35"/>
+    <rect x="8" y="8" width="864" height="238" rx="24" fill="#131924" fill-opacity="0.35"/>
   </g>
 
   <g clip-path="url(#st-clip)">
     <g filter="url(#st-blur)">
-      <circle cx="150" cy="80" r="115" fill="#2B3F66" opacity="0.76"/>
-      <circle cx="440" cy="180" r="120" fill="#473725" opacity="0.72"/>
-      <circle cx="730" cy="95" r="115" fill="#21423C" opacity="0.78"/>
+      <circle cx="150" cy="80" r="118" fill="#2B4068" opacity="0.78"/>
+      <circle cx="440" cy="180" r="122" fill="#4A3926" opacity="0.72"/>
+      <circle cx="730" cy="95" r="118" fill="#1F443D" opacity="0.80"/>
     </g>
 
-    <rect x="16" y="10" width="848" height="234" rx="24" fill="url(#st-glass)"/>
-    <line x1="44" y1="11" x2="836" y2="11" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="1.1"/>
+    <rect x="8" y="8" width="864" height="238" rx="24" fill="url(#st-glass)"/>
+    <line x1="36" y1="9.2" x2="844" y2="9.2" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="1.1"/>
 
-    <!-- Pillar 1: Algorithmic Core -->
-    <g transform="translate(36, 30)">
-      <rect x="0" y="0" width="256" height="194" rx="18" fill="url(#st-inner)" stroke="#94A3B8" stroke-opacity="0.48" stroke-width="1"/>
-      <g transform="translate(36, 40)">
+    <!-- Pillar 1 -->
+    <g transform="translate(26, 28)">
+      <rect x="0" y="0" width="264" height="198" rx="18" fill="url(#st-inner)" stroke="#94A3B8" stroke-opacity="0.50" stroke-width="1"/>
+      <g transform="translate(38, 40)">
         <g class="ico-1">
-          <polygon points="0.0,-12.5 21.65,0.0 0.0,12.5 -21.65,0.0" fill="#A6BCE3" stroke="#4B6496" stroke-width="1"/>
+          <polygon points="0.0,-12.5 21.65,0.0 0.0,12.5 -21.65,0.0" fill="#ABC1E8" stroke="#4B6496" stroke-width="1"/>
           <polygon points="-21.65,0.0 0.0,12.5 0.0,23.5 -21.65,11.0" fill="#6B85B8" fill-opacity="0.88" stroke="#4B6496" stroke-width="0.9"/>
-          <polygon points="0.0,12.5 21.65,0.0 21.65,11.0 0.0,23.5" fill="#3D5178" fill-opacity="0.90" stroke="#4B6496" stroke-width="0.9"/>
+          <polygon points="0.0,12.5 21.65,0.0 21.65,11.0 0.0,23.5" fill="#3B5076" fill-opacity="0.90" stroke="#4B6496" stroke-width="0.9"/>
         </g>
       </g>
-      <text x="68" y="38" class="sans" font-size="15" font-weight="700" fill="#F1F5F9">Algorithmic Core</text>
-      <text x="68" y="55" class="sans" font-size="11.5" fill="#9BA8BC">Problem-solving &amp; rigor</text>
-      <line x1="20" y1="78" x2="236" y2="78" stroke="#94A3B8" stroke-opacity="0.32" stroke-width="1"/>
+      <text x="70" y="38" class="sans" font-size="15" font-weight="700" fill="#F1F5F9">Algorithmic Core</text>
+      <text x="70" y="55" class="sans" font-size="11.5" fill="#9BA8BC">Problem-solving &amp; rigor</text>
+      <line x1="20" y1="78" x2="244" y2="78" stroke="#94A3B8" stroke-opacity="0.34" stroke-width="1"/>
       <text x="20" y="100" class="sans" font-size="11.5" fill="#9BA8BC">Structured problem decomposition</text>
       <text x="20" y="116" class="sans" font-size="11.5" fill="#9BA8BC">and algorithmic optimization.</text>
-      <g transform="translate(20, 128)">
-        <rect x="0" y="0" width="54" height="24" rx="8" fill="#1F293A" fill-opacity="0.9" stroke="#4B6496" stroke-opacity="0.7" stroke-width="0.9"/><text x="27.0" y="15.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">Java</text><rect x="62" y="0" width="104" height="24" rx="8" fill="#1F293A" fill-opacity="0.9" stroke="#4B6496" stroke-opacity="0.7" stroke-width="0.9"/><text x="114.0" y="15.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">Data Structures</text><rect x="0" y="32" width="82" height="24" rx="8" fill="#1F293A" fill-opacity="0.9" stroke="#4B6496" stroke-opacity="0.7" stroke-width="0.9"/><text x="41.0" y="47.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">Algorithms</text><rect x="90" y="32" width="76" height="24" rx="8" fill="#1F293A" fill-opacity="0.9" stroke="#4B6496" stroke-opacity="0.7" stroke-width="0.9"/><text x="128.0" y="47.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">LeetCode</text>
-      </g>
+      <g transform="translate(20, 130)"><rect x="0" y="0" width="54" height="24" rx="8" fill="#1F293B" fill-opacity="0.90" stroke="#4B6496" stroke-opacity="0.7" stroke-width="0.9"/><text x="27.0" y="15.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">Java</text><rect x="62" y="0" width="104" height="24" rx="8" fill="#1F293B" fill-opacity="0.90" stroke="#4B6496" stroke-opacity="0.7" stroke-width="0.9"/><text x="114.0" y="15.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">Data Structures</text><rect x="0" y="32" width="82" height="24" rx="8" fill="#1F293B" fill-opacity="0.90" stroke="#4B6496" stroke-opacity="0.7" stroke-width="0.9"/><text x="41.0" y="47.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">Algorithms</text><rect x="90" y="32" width="76" height="24" rx="8" fill="#1F293B" fill-opacity="0.90" stroke="#4B6496" stroke-opacity="0.7" stroke-width="0.9"/><text x="128.0" y="47.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">LeetCode</text></g>
     </g>
 
-    <!-- Pillar 2: AI, ML & Computer Vision -->
-    <g transform="translate(312, 30)">
-      <rect x="0" y="0" width="256" height="194" rx="18" fill="url(#st-inner)" stroke="#94A3B8" stroke-opacity="0.48" stroke-width="1"/>
-      <g transform="translate(36, 45)">
+    <!-- Pillar 2 -->
+    <g transform="translate(308, 28)">
+      <rect x="0" y="0" width="264" height="198" rx="18" fill="url(#st-inner)" stroke="#94A3B8" stroke-opacity="0.50" stroke-width="1"/>
+      <g transform="translate(38, 45)">
         <g class="ico-2">
-          <polygon points="0.0,-13.0 22.52,0.0 0.0,13.0 -22.52,0.0" fill="#2D384C" stroke="#7D6442" stroke-width="1"/>
-          <polygon points="-22.52,0.0 0.0,13.0 0.0,18.0 -22.52,5.0" fill="#202838" stroke="#7D6442" stroke-width="0.8"/>
-          <polygon points="0.0,13.0 22.52,0.0 22.52,5.0 0.0,18.0" fill="#161C28" stroke="#7D6442" stroke-width="0.8"/>
+          <polygon points="0.0,-13.0 22.52,0.0 0.0,13.0 -22.52,0.0" fill="#2E3A4E" stroke="#7E6442" stroke-width="1"/>
+          <polygon points="-22.52,0.0 0.0,13.0 0.0,18.0 -22.52,5.0" fill="#202838" stroke="#7E6442" stroke-width="0.8"/>
+          <polygon points="0.0,13.0 22.52,0.0 22.52,5.0 0.0,18.0" fill="#161C28" stroke="#7E6442" stroke-width="0.8"/>
           <g transform="translate(0, -8)">
-            <polygon points="0.0,-13.0 22.52,0.0 0.0,13.0 -22.52,0.0" fill="#9E845E" fill-opacity="0.42" stroke="#FFFFFF" stroke-width="1"/>
+            <polygon points="0.0,-13.0 22.52,0.0 0.0,13.0 -22.52,0.0" fill="#A38862" fill-opacity="0.44" stroke="#FFFFFF" stroke-width="1"/>
           </g>
         </g>
       </g>
-      <text x="68" y="38" class="sans" font-size="15" font-weight="700" fill="#F1F5F9">AI, ML &amp; Vision</text>
-      <text x="68" y="55" class="sans" font-size="11.5" fill="#9BA8BC">Perception &amp; reasoning</text>
-      <line x1="20" y1="78" x2="236" y2="78" stroke="#94A3B8" stroke-opacity="0.32" stroke-width="1"/>
+      <text x="70" y="38" class="sans" font-size="15" font-weight="700" fill="#F1F5F9">AI, ML &amp; Vision</text>
+      <text x="70" y="55" class="sans" font-size="11.5" fill="#9BA8BC">Perception &amp; reasoning</text>
+      <line x1="20" y1="78" x2="244" y2="78" stroke="#94A3B8" stroke-opacity="0.34" stroke-width="1"/>
       <text x="20" y="100" class="sans" font-size="11.5" fill="#9BA8BC">Real-time object detection, facial</text>
       <text x="20" y="116" class="sans" font-size="11.5" fill="#9BA8BC">landmarks &amp; LLM diagnostic flows.</text>
-      <g transform="translate(20, 128)">
-        <rect x="0" y="0" width="64" height="24" rx="8" fill="#1F293A" fill-opacity="0.9" stroke="#7D6442" stroke-opacity="0.7" stroke-width="0.9"/><text x="32.0" y="15.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">Python</text><rect x="72" y="0" width="68" height="24" rx="8" fill="#1F293A" fill-opacity="0.9" stroke="#7D6442" stroke-opacity="0.7" stroke-width="0.9"/><text x="106.0" y="15.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">OpenCV</text><rect x="148" y="0" width="68" height="24" rx="8" fill="#1F293A" fill-opacity="0.9" stroke="#7D6442" stroke-opacity="0.7" stroke-width="0.9"/><text x="182.0" y="15.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">YOLOv8</text><rect x="0" y="32" width="82" height="24" rx="8" fill="#1F293A" fill-opacity="0.9" stroke="#7D6442" stroke-opacity="0.7" stroke-width="0.9"/><text x="41.0" y="47.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">MediaPipe</text><rect x="90" y="32" width="76" height="24" rx="8" fill="#1F293A" fill-opacity="0.9" stroke="#7D6442" stroke-opacity="0.7" stroke-width="0.9"/><text x="128.0" y="47.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">Groq LLM</text>
-      </g>
+      <g transform="translate(20, 130)"><rect x="0" y="0" width="64" height="24" rx="8" fill="#1F293B" fill-opacity="0.90" stroke="#7E6442" stroke-opacity="0.7" stroke-width="0.9"/><text x="32.0" y="15.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">Python</text><rect x="72" y="0" width="68" height="24" rx="8" fill="#1F293B" fill-opacity="0.90" stroke="#7E6442" stroke-opacity="0.7" stroke-width="0.9"/><text x="106.0" y="15.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">OpenCV</text><rect x="148" y="0" width="68" height="24" rx="8" fill="#1F293B" fill-opacity="0.90" stroke="#7E6442" stroke-opacity="0.7" stroke-width="0.9"/><text x="182.0" y="15.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">YOLOv8</text><rect x="0" y="32" width="82" height="24" rx="8" fill="#1F293B" fill-opacity="0.90" stroke="#7E6442" stroke-opacity="0.7" stroke-width="0.9"/><text x="41.0" y="47.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">MediaPipe</text><rect x="90" y="32" width="76" height="24" rx="8" fill="#1F293B" fill-opacity="0.90" stroke="#7E6442" stroke-opacity="0.7" stroke-width="0.9"/><text x="128.0" y="47.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">Groq LLM</text></g>
     </g>
 
-    <!-- Pillar 3: Telemetry & Edge Systems -->
-    <g transform="translate(588, 30)">
-      <rect x="0" y="0" width="256" height="194" rx="18" fill="url(#st-inner)" stroke="#94A3B8" stroke-opacity="0.48" stroke-width="1"/>
-      <g transform="translate(36, 40)">
+    <!-- Pillar 3 -->
+    <g transform="translate(590, 28)">
+      <rect x="0" y="0" width="264" height="198" rx="18" fill="url(#st-inner)" stroke="#94A3B8" stroke-opacity="0.50" stroke-width="1"/>
+      <g transform="translate(38, 40)">
         <g class="ico-3">
-          <polygon points="0.0,-12.5 21.65,0.0 0.0,12.5 -21.65,0.0" fill="#1D3631" stroke="#467066" stroke-width="1"/>
-          <polygon points="-21.65,0.0 0.0,12.5 0.0,23.5 -21.65,11.0" fill="#263145" stroke="#467066" stroke-width="0.9"/>
-          <polygon points="0.0,12.5 21.65,0.0 21.65,11.0 0.0,23.5" fill="#76A89C" fill-opacity="0.65" stroke="#467066" stroke-width="0.9"/>
-          <circle cx="0" cy="-2" r="3.4" fill="#76A89C"/>
+          <polygon points="0.0,-12.5 21.65,0.0 0.0,12.5 -21.65,0.0" fill="#1C3731" stroke="#467267" stroke-width="1"/>
+          <polygon points="-21.65,0.0 0.0,12.5 0.0,23.5 -21.65,11.0" fill="#263246" stroke="#467267" stroke-width="0.9"/>
+          <polygon points="0.0,12.5 21.65,0.0 21.65,11.0 0.0,23.5" fill="#76AA9E" fill-opacity="0.65" stroke="#467267" stroke-width="0.9"/>
+          <circle cx="0" cy="-2" r="3.4" fill="#76AA9E"/>
         </g>
       </g>
-      <text x="68" y="38" class="sans" font-size="15" font-weight="700" fill="#F1F5F9">Systems &amp; Edge</text>
-      <text x="68" y="55" class="sans" font-size="11.5" fill="#9BA8BC">Telemetry &amp; hardware</text>
-      <line x1="20" y1="78" x2="236" y2="78" stroke="#94A3B8" stroke-opacity="0.32" stroke-width="1"/>
+      <text x="70" y="38" class="sans" font-size="15" font-weight="700" fill="#F1F5F9">Systems &amp; Edge</text>
+      <text x="70" y="55" class="sans" font-size="11.5" fill="#9BA8BC">Telemetry &amp; hardware</text>
+      <line x1="20" y1="78" x2="244" y2="78" stroke="#94A3B8" stroke-opacity="0.34" stroke-width="1"/>
       <text x="20" y="100" class="sans" font-size="11.5" fill="#9BA8BC">Streaming pipelines, low-latency</text>
       <text x="20" y="116" class="sans" font-size="11.5" fill="#9BA8BC">UDP actuation &amp; live telemetry UI.</text>
-      <g transform="translate(20, 128)">
-        <rect x="0" y="0" width="58" height="24" rx="8" fill="#1F293A" fill-opacity="0.9" stroke="#467066" stroke-opacity="0.7" stroke-width="0.9"/><text x="29.0" y="15.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">Kafka</text><rect x="66" y="0" width="54" height="24" rx="8" fill="#1F293A" fill-opacity="0.9" stroke="#467066" stroke-opacity="0.7" stroke-width="0.9"/><text x="93.0" y="15.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">Flask</text><rect x="128" y="0" width="84" height="24" rx="8" fill="#1F293A" fill-opacity="0.9" stroke="#467066" stroke-opacity="0.7" stroke-width="0.9"/><text x="170.0" y="15.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">ESP32 C++</text><rect x="0" y="32" width="78" height="24" rx="8" fill="#1F293A" fill-opacity="0.9" stroke="#467066" stroke-opacity="0.7" stroke-width="0.9"/><text x="39.0" y="47.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">UDP / SSE</text><rect x="86" y="32" width="80" height="24" rx="8" fill="#1F293A" fill-opacity="0.9" stroke="#467066" stroke-opacity="0.7" stroke-width="0.9"/><text x="126.0" y="47.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">JavaScript</text>
-      </g>
+      <g transform="translate(20, 130)"><rect x="0" y="0" width="58" height="24" rx="8" fill="#1F293B" fill-opacity="0.90" stroke="#467267" stroke-opacity="0.7" stroke-width="0.9"/><text x="29.0" y="15.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">Kafka</text><rect x="66" y="0" width="54" height="24" rx="8" fill="#1F293B" fill-opacity="0.90" stroke="#467267" stroke-opacity="0.7" stroke-width="0.9"/><text x="93.0" y="15.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">Flask</text><rect x="128" y="0" width="84" height="24" rx="8" fill="#1F293B" fill-opacity="0.90" stroke="#467267" stroke-opacity="0.7" stroke-width="0.9"/><text x="170.0" y="15.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">ESP32 C++</text><rect x="0" y="32" width="78" height="24" rx="8" fill="#1F293B" fill-opacity="0.90" stroke="#467267" stroke-opacity="0.7" stroke-width="0.9"/><text x="39.0" y="47.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">UDP / SSE</text><rect x="86" y="32" width="80" height="24" rx="8" fill="#1F293B" fill-opacity="0.90" stroke="#467267" stroke-opacity="0.7" stroke-width="0.9"/><text x="126.0" y="47.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">JavaScript</text></g>
     </g>
 
-    <rect x="16.6" y="10.6" width="846.8" height="232.8" rx="23.4" fill="none" stroke="url(#st-border)" stroke-width="1.3"/>
+    <rect x="8.6" y="8.6" width="862.8" height="236.8" rx="23.4" fill="none" stroke="url(#st-border)" stroke-width="1.3"/>
   </g>
 </svg>
