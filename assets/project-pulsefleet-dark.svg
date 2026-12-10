@@ -81,7 +81,7 @@
       <path d="M 26 96 C 84 94, 118 106, 174 96 C 232 85, 276 92, 330 78 C 362 70, 382 72, 400 68" fill="none" stroke="#C7A779" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.88"/>
 
       <!-- 4-Stage Condense Pipeline Rail -->
-      <g transform="translate(52, 46)">
+      <g transform="translate(61, 46)">
         <line x1="12" y1="0" x2="294" y2="0" stroke="#94A3B8" stroke-opacity="0.5" stroke-width="1.4"/>
         <!-- Animated telemetry packet -->
         <circle class="pf-packet" cx="18" cy="0" r="3.4" fill="#76A89C"/>

@@ -50,13 +50,15 @@
     <!-- Pillar 1: Algorithmic Core -->
     <g transform="translate(36, 30)">
       <rect x="0" y="0" width="256" height="194" rx="18" fill="url(#st-inner)" stroke="#CBD5E1" stroke-opacity="0.48" stroke-width="1"/>
-      <g class="ico-1" transform="translate(40, 38)">
-        <polygon points="0.0,-17.0 29.44,0.0 0.0,17.0 -29.44,0.0" fill="#F8FAFC" stroke="#9FB3D9" stroke-width="1"/>
-        <polygon points="-29.44,0.0 0.0,17.0 0.0,32.0 -29.44,15.0" fill="#DCE6F5" fill-opacity="0.88" stroke="#9FB3D9" stroke-width="0.9"/>
-        <polygon points="0.0,17.0 29.44,0.0 29.44,15.0 0.0,32.0" fill="#B3C4E0" fill-opacity="0.90" stroke="#9FB3D9" stroke-width="0.9"/>
+      <g transform="translate(36, 40)">
+        <g class="ico-1">
+          <polygon points="0.0,-12.5 21.65,0.0 0.0,12.5 -21.65,0.0" fill="#F8FAFC" stroke="#9FB3D9" stroke-width="1"/>
+          <polygon points="-21.65,0.0 0.0,12.5 0.0,23.5 -21.65,11.0" fill="#DCE6F5" fill-opacity="0.88" stroke="#9FB3D9" stroke-width="0.9"/>
+          <polygon points="0.0,12.5 21.65,0.0 21.65,11.0 0.0,23.5" fill="#B3C4E0" fill-opacity="0.90" stroke="#9FB3D9" stroke-width="0.9"/>
+        </g>
       </g>
-      <text x="72" y="38" class="sans" font-size="15" font-weight="700" fill="#0F172A">Algorithmic Core</text>
-      <text x="72" y="55" class="sans" font-size="11.5" fill="#475569">Problem-solving &amp; rigor</text>
+      <text x="68" y="38" class="sans" font-size="15" font-weight="700" fill="#0F172A">Algorithmic Core</text>
+      <text x="68" y="55" class="sans" font-size="11.5" fill="#475569">Problem-solving &amp; rigor</text>
       <line x1="20" y1="78" x2="236" y2="78" stroke="#CBD5E1" stroke-opacity="0.32" stroke-width="1"/>
       <text x="20" y="100" class="sans" font-size="11.5" fill="#475569">Structured problem decomposition</text>
       <text x="20" y="116" class="sans" font-size="11.5" fill="#475569">and algorithmic optimization.</text>
@@ -68,16 +70,18 @@
     <!-- Pillar 2: AI, ML & Computer Vision -->
     <g transform="translate(312, 30)">
       <rect x="0" y="0" width="256" height="194" rx="18" fill="url(#st-inner)" stroke="#CBD5E1" stroke-opacity="0.48" stroke-width="1"/>
-      <g class="ico-2" transform="translate(40, 44)">
-        <polygon points="0.0,-18.0 31.18,0.0 0.0,18.0 -31.18,0.0" fill="#E5EBF4" stroke="#D4BF9E" stroke-width="1"/>
-        <polygon points="-31.18,0.0 0.0,18.0 0.0,24.0 -31.18,6.0" fill="#CBD5E4" stroke="#D4BF9E" stroke-width="0.8"/>
-        <polygon points="0.0,18.0 31.18,0.0 31.18,6.0 0.0,24.0" fill="#AEBBD1" stroke="#D4BF9E" stroke-width="0.8"/>
-        <g transform="translate(0, -10)">
-          <polygon points="0.0,-18.0 31.18,0.0 0.0,18.0 -31.18,0.0" fill="#DFCEB6" fill-opacity="0.42" stroke="#FFFFFF" stroke-width="1"/>
+      <g transform="translate(36, 45)">
+        <g class="ico-2">
+          <polygon points="0.0,-13.0 22.52,0.0 0.0,13.0 -22.52,0.0" fill="#E5EBF4" stroke="#D4BF9E" stroke-width="1"/>
+          <polygon points="-22.52,0.0 0.0,13.0 0.0,18.0 -22.52,5.0" fill="#CBD5E4" stroke="#D4BF9E" stroke-width="0.8"/>
+          <polygon points="0.0,13.0 22.52,0.0 22.52,5.0 0.0,18.0" fill="#AEBBD1" stroke="#D4BF9E" stroke-width="0.8"/>
+          <g transform="translate(0, -8)">
+            <polygon points="0.0,-13.0 22.52,0.0 0.0,13.0 -22.52,0.0" fill="#DFCEB6" fill-opacity="0.42" stroke="#FFFFFF" stroke-width="1"/>
+          </g>
         </g>
       </g>
-      <text x="72" y="38" class="sans" font-size="15" font-weight="700" fill="#0F172A">AI, ML &amp; Vision</text>
-      <text x="72" y="55" class="sans" font-size="11.5" fill="#475569">Perception &amp; reasoning</text>
+      <text x="68" y="38" class="sans" font-size="15" font-weight="700" fill="#0F172A">AI, ML &amp; Vision</text>
+      <text x="68" y="55" class="sans" font-size="11.5" fill="#475569">Perception &amp; reasoning</text>
       <line x1="20" y1="78" x2="236" y2="78" stroke="#CBD5E1" stroke-opacity="0.32" stroke-width="1"/>
       <text x="20" y="100" class="sans" font-size="11.5" fill="#475569">Real-time object detection, facial</text>
       <text x="20" y="116" class="sans" font-size="11.5" fill="#475569">landmarks &amp; LLM diagnostic flows.</text>
@@ -89,14 +93,16 @@
     <!-- Pillar 3: Telemetry & Edge Systems -->
     <g transform="translate(588, 30)">
       <rect x="0" y="0" width="256" height="194" rx="18" fill="url(#st-inner)" stroke="#CBD5E1" stroke-opacity="0.48" stroke-width="1"/>
-      <g class="ico-3" transform="translate(40, 38)">
-        <polygon points="0.0,-17.0 29.44,0.0 0.0,17.0 -29.44,0.0" fill="#E5F0ED" stroke="#9CC2B8" stroke-width="1"/>
-        <polygon points="-29.44,0.0 0.0,17.0 0.0,32.0 -29.44,15.0" fill="#D7E1F1" stroke="#9CC2B8" stroke-width="0.9"/>
-        <polygon points="0.0,17.0 29.44,0.0 29.44,15.0 0.0,32.0" fill="#3E7065" fill-opacity="0.65" stroke="#9CC2B8" stroke-width="0.9"/>
-        <circle cx="0" cy="-2" r="4" fill="#3E7065"/>
+      <g transform="translate(36, 40)">
+        <g class="ico-3">
+          <polygon points="0.0,-12.5 21.65,0.0 0.0,12.5 -21.65,0.0" fill="#E5F0ED" stroke="#9CC2B8" stroke-width="1"/>
+          <polygon points="-21.65,0.0 0.0,12.5 0.0,23.5 -21.65,11.0" fill="#D7E1F1" stroke="#9CC2B8" stroke-width="0.9"/>
+          <polygon points="0.0,12.5 21.65,0.0 21.65,11.0 0.0,23.5" fill="#3E7065" fill-opacity="0.65" stroke="#9CC2B8" stroke-width="0.9"/>
+          <circle cx="0" cy="-2" r="3.4" fill="#3E7065"/>
+        </g>
       </g>
-      <text x="72" y="38" class="sans" font-size="15" font-weight="700" fill="#0F172A">Systems &amp; Edge</text>
-      <text x="72" y="55" class="sans" font-size="11.5" fill="#475569">Telemetry &amp; hardware</text>
+      <text x="68" y="38" class="sans" font-size="15" font-weight="700" fill="#0F172A">Systems &amp; Edge</text>
+      <text x="68" y="55" class="sans" font-size="11.5" fill="#475569">Telemetry &amp; hardware</text>
       <line x1="20" y1="78" x2="236" y2="78" stroke="#CBD5E1" stroke-opacity="0.32" stroke-width="1"/>
       <text x="20" y="100" class="sans" font-size="11.5" fill="#475569">Streaming pipelines, low-latency</text>
       <text x="20" y="116" class="sans" font-size="11.5" fill="#475569">UDP actuation &amp; live telemetry UI.</text>
