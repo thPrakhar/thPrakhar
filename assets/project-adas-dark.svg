@@ -1,20 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 310" width="440" height="310" role="img" aria-label="ADAS Autonomous Rover — Edge-Compute and Computer Vision">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 324" width="440" height="324" role="img" aria-label="ADAS Autonomous Rover — Edge-Compute and Computer Vision">
   <defs>
     <clipPath id="ad-clip">
-      <rect x="8" y="6" width="424" height="296" rx="22"/>
+      <rect x="8" y="6" width="424" height="310" rx="22"/>
     </clipPath>
     <clipPath id="ad-stage-clip">
-      <rect x="24" y="22" width="392" height="134" rx="16"/>
+      <rect x="24" y="22" width="392" height="148" rx="16"/>
     </clipPath>
     <filter id="ad-shadow" x="-8%" y="-10%" width="116%" height="126%">
-      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000000" flood-opacity="0.42"/>
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000000" flood-opacity="0.45"/>
     </filter>
     <filter id="ad-blur" x="-30%" y="-30%" width="160%" height="160%">
       <feGaussianBlur stdDeviation="28"/>
     </filter>
+    <filter id="ad-soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
     <linearGradient id="ad-glass" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#1A2333" stop-opacity="0.82"/>
-      <stop offset="100%" stop-color="#131924" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#121823" stop-opacity="0.78"/>
     </linearGradient>
     <linearGradient id="ad-border" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.24"/>
@@ -22,100 +25,143 @@
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.07"/>
     </linearGradient>
     <linearGradient id="ad-stage-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#243044" stop-opacity="0.76"/>
-      <stop offset="100%" stop-color="#171F2E" stop-opacity="0.60"/>
+      <stop offset="0%" stop-color="#222D40" stop-opacity="0.80"/>
+      <stop offset="100%" stop-color="#161E2D" stop-opacity="0.62"/>
     </linearGradient>
-    <linearGradient id="ad-corridor" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#76AA9E" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#76AA9E" stop-opacity="0.24"/>
+    <linearGradient id="road-surface" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.52"/>
+    </linearGradient>
+    <linearGradient id="beam-cone" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#C9A879" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#C9A879" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="rover-shell" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#445573" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#2B374F" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="rover-canopy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#768FB8" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#1E2B42" stop-opacity="0.95"/>
     </linearGradient>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
       .mono { font-family: 'SF Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-      @keyframes laneDash { 0% { stroke-dashoffset: 36; } 100% { stroke-dashoffset: 0; } }
-      @keyframes sonarWave { 0% { transform: scale(0.75); opacity: 0.78; } 100% { transform: scale(1.55); opacity: 0; } }
-      @keyframes reticleFloat { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(6px); } }
-      .ad-center-lane { stroke-dasharray: 9 9; animation: laneDash 1.4s linear infinite; }
-      .ad-sonar-1 { transform-origin: 220px 110px; animation: sonarWave 2.8s ease-out infinite; }
-      .ad-sonar-2 { transform-origin: 220px 110px; animation: sonarWave 2.8s ease-out 1.4s infinite; }
-      .ad-reticle { animation: reticleFloat 5s ease-in-out infinite; }
+      @keyframes laneDash { 0% { stroke-dashoffset: 32; } 100% { stroke-dashoffset: 0; } }
+      @keyframes sonarWave { 0% { transform: scale(0.70); opacity: 0.85; } 100% { transform: scale(1.60); opacity: 0; } }
+      @keyframes lidarSweep { 0%, 100% { transform: rotate(-16deg); } 50% { transform: rotate(16deg); } }
+      .ad-center-lane { stroke-dasharray: 8 8; animation: laneDash 1.2s linear infinite; }
+      .ad-sonar-1 { transform-origin: 220px 124px; animation: sonarWave 2.6s ease-out infinite; }
+      .ad-sonar-2 { transform-origin: 220px 124px; animation: sonarWave 2.6s ease-out 1.3s infinite; }
+      .ad-lidar { transform-origin: 220px 123px; animation: lidarSweep 4.5s ease-in-out infinite; }
     </style>
   </defs>
 
   <g filter="url(#ad-shadow)">
-    <rect x="8" y="6" width="424" height="296" rx="22" fill="#131924" fill-opacity="0.35"/>
+    <rect x="8" y="6" width="424" height="310" rx="22" fill="#121823" fill-opacity="0.35"/>
   </g>
 
   <g clip-path="url(#ad-clip)">
     <g filter="url(#ad-blur)">
-      <circle cx="330" cy="65" r="98" fill="#1F443D" opacity="0.84"/>
-      <circle cx="90" cy="230" r="98" fill="#2B4068" opacity="0.72"/>
+      <circle cx="330" cy="70" r="102" fill="#1F443D" opacity="0.86"/>
+      <circle cx="90" cy="235" r="102" fill="#2B4068" opacity="0.72"/>
     </g>
 
-    <rect x="8" y="6" width="424" height="296" rx="22" fill="url(#ad-glass)"/>
+    <rect x="8" y="6" width="424" height="310" rx="22" fill="url(#ad-glass)"/>
     <line x1="34" y1="7.2" x2="406" y2="7.2" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="1"/>
 
-    <!-- Top Animated 3D Perspective Lane & Sensor Stage -->
+    <!-- Top 3D Autonomous Perception Corridor Viewport -->
     <g clip-path="url(#ad-stage-clip)">
-      <rect x="24" y="22" width="392" height="134" rx="16" fill="url(#ad-stage-bg)"/>
-      <!-- Subtle Terrain Horizon Grid -->
-      <line x1="24" y1="54" x2="416" y2="54" stroke="#64748B" stroke-opacity="0.30" stroke-width="0.9"/>
-      <g stroke="#64748B" stroke-opacity="0.18" stroke-width="0.8">
-        <line x1="48" y1="54" x2="24" y2="156"/>
-        <line x1="116" y1="54" x2="62" y2="156"/>
-        <line x1="324" y1="54" x2="378" y2="156"/>
-        <line x1="392" y1="54" x2="416" y2="156"/>
+      <rect x="24" y="22" width="392" height="148" rx="16" fill="url(#ad-stage-bg)"/>
+
+      <!-- Atmospheric Terrain Grid -->
+      <line x1="24" y1="62" x2="416" y2="62" stroke="#64748B" stroke-opacity="0.28" stroke-width="0.9"/>
+      <g stroke="#64748B" stroke-opacity="0.16" stroke-width="0.8">
+        <line x1="56" y1="62" x2="24" y2="150"/>
+        <line x1="126" y1="62" x2="72" y2="170"/>
+        <line x1="314" y1="62" x2="368" y2="170"/>
+        <line x1="384" y1="62" x2="416" y2="150"/>
       </g>
 
-      <!-- 3D Perspective Safe Lane Corridor -->
-      <polygon points="186,54 254,54 342,156 98,156" fill="url(#ad-corridor)"/>
-      <line x1="186" y1="54" x2="98" y2="156" stroke="#76AA9E" stroke-width="2" stroke-opacity="0.88"/>
-      <line x1="254" y1="54" x2="342" y2="156" stroke="#76AA9E" stroke-width="2" stroke-opacity="0.88"/>
-      <line class="ad-center-lane" x1="220" y1="54" x2="220" y2="156" stroke="#8CA6D9" stroke-width="1.6" stroke-opacity="0.80"/>
+      <!-- Curved 3D Highway Surface -->
+      <path d="M 188 62 L 252 62 C 282 96, 318 134, 344 170 L 96 170 C 122 134, 158 96, 188 62 Z" fill="url(#road-surface)"/>
+      <path d="M 188 62 C 158 96, 122 134, 96 170" fill="none" stroke="#76AA9E" stroke-width="2" stroke-opacity="0.88"/>
+      <path d="M 252 62 C 282 96, 318 134, 344 170" fill="none" stroke="#76AA9E" stroke-width="2" stroke-opacity="0.88"/>
+      <line class="ad-center-lane" x1="220" y1="62" x2="220" y2="170" stroke="#8CA6D9" stroke-width="1.6" stroke-opacity="0.82"/>
 
-      <g stroke="#64748B" stroke-opacity="0.26" stroke-width="0.9">
-        <line x1="142" y1="104" x2="298" y2="104" stroke-dasharray="3 4"/>
-        <line x1="168" y1="76" x2="272" y2="76" stroke-dasharray="3 4"/>
+      <!-- Soft Headlamp / Sensor Projection Cones Ahead of Vehicle -->
+      <polygon points="196,120 162,74 218,74 210,120" fill="url(#beam-cone)"/>
+      <polygon points="230,120 222,74 278,74 244,120" fill="url(#beam-cone)"/>
+
+      <!-- Sweeping Roof LiDAR Perception Wedge -->
+      <g class="ad-lidar">
+        <path d="M 220 123 L 194 70 A 56 20 0 0 1 246 70 Z" fill="#76AA9E" fill-opacity="0.14" stroke="#76AA9E" stroke-opacity="0.32" stroke-width="0.8"/>
       </g>
 
-      <!-- Ultrasonic HC-SR04 Proximity Waves -->
-      <path class="ad-sonar-1" d="M 196 96 A 28 19 0 0 1 244 96" fill="none" stroke="#C9A879" stroke-width="1.7"/>
-      <path class="ad-sonar-2" d="M 196 96 A 28 19 0 0 1 244 96" fill="none" stroke="#C9A879" stroke-width="1.7"/>
+      <!-- Ultrasonic HC-SR04 Proximity Wave Arcs -->
+      <path class="ad-sonar-1" d="M 192 108 A 34 14 0 0 1 248 108" fill="none" stroke="#C9A879" stroke-width="1.6"/>
+      <path class="ad-sonar-2" d="M 192 108 A 34 14 0 0 1 248 108" fill="none" stroke="#C9A879" stroke-width="1.6"/>
 
-      <!-- Detailed 3D Isometric Rover Assembly -->
-      <g transform="translate(220, 122)">
-        <polygon points="-3.46,-15.0 25.98,2.0 3.46,15.0 -25.98,-2.0" fill="#3B4B66" stroke="#8CA6D9" stroke-width="1.0"/>
-        <polygon points="-25.98,-2.0 3.46,15.0 3.46,21.0 -25.98,4.0" fill="#1C2434" stroke="#4B6496" stroke-width="0.8"/>
-        <polygon points="3.46,15.0 25.98,2.0 25.98,8.0 3.46,21.0" fill="#131924" stroke="#4B6496" stroke-width="0.8"/>
-        <g transform="translate(0, -6)">
-          <polygon points="0.0,-9.0 15.59,0.0 0.0,9.0 -15.59,0.0" fill="#1C3731" stroke="#467267" stroke-width="0.9"/>
-          <polygon points="-15.59,0.0 0.0,9.0 0.0,13.0 -15.59,4.0" fill="#263246" stroke="#467267" stroke-width="0.7"/>
-          <polygon points="0.0,9.0 15.59,0.0 15.59,4.0 0.0,13.0" fill="#76AA9E" fill-opacity="0.65" stroke="#467267" stroke-width="0.7"/>
-          <circle cx="0" cy="0" r="2.8" fill="#76AA9E"/>
-        </g>
+      <!-- YOLOv8 Detected Hazard Bounding Box on Ahead Lane -->
+      <g transform="translate(242, 64)">
+        <rect x="-2" y="-2" width="24" height="22" rx="4" fill="#352A1E" fill-opacity="0.72" stroke="#C9A879" stroke-width="1"/>
+        <!-- Mini 3D obstacle block inside detection box -->
+        <polygon points="10,4 17,8 10,12 3,8" fill="#C9A879" opacity="0.85"/>
+        <polygon points="3,8 10,12 10,17 3,13" fill="#36291A" opacity="0.85"/>
+        <polygon points="17,8 10,12 10,17 17,13" fill="#A58559" opacity="0.90"/>
       </g>
 
-      <!-- Floating Frosted Vision Reticle -->
-      <g transform="translate(274, 34)">
-        <g class="ad-reticle">
-          <rect x="-4" y="-4" width="114" height="32" rx="8" fill="#1F293B" fill-opacity="0.68" stroke="#94A3B8" stroke-opacity="0.45" stroke-width="0.8"/>
-          <path d="M 4 8 L 4 3 L 9 3 M 24 3 L 29 3 L 29 8 M 29 16 L 29 21 L 24 21 M 9 21 L 4 21 L 4 16" fill="none" stroke="#C9A879" stroke-width="1.3"/>
-          <text x="36" y="15.5" class="mono" font-size="8.5" font-weight="600" fill="#C9A879">LKA · AEB</text>
-        </g>
+      <!-- 3D Sculpted Autonomous Rover / Vehicle (Elevated 3/4 Rear-Top Perspective) -->
+      <g transform="translate(220, 134)">
+        <!-- Contact shadow -->
+        <ellipse cx="0" cy="14" rx="34" ry="8" fill="#000000" opacity="0.28" filter="url(#ad-soft)"/>
+        <!-- 4 Recessed Wheels -->
+        <rect x="-27" y="-8" width="7" height="14" rx="3" fill="#0F172A"/>
+        <rect x="20" y="-8" width="7" height="14" rx="3" fill="#0F172A"/>
+        <rect x="-29" y="4" width="8" height="15" rx="3" fill="#0F172A"/>
+        <rect x="21" y="4" width="8" height="15" rx="3" fill="#0F172A"/>
+
+        <!-- Sculpted Lower Body Shell -->
+        <path d="M -25 10 Q -28 -8, -20 -18 Q 0 -22, 20 -18 Q 28 -8, 25 10 Q 24 16, 16 16 L -16 16 Q -24 16, -25 10 Z"
+              fill="url(#rover-shell)" stroke="#FFFFFF" stroke-opacity="0.90" stroke-width="1.2"/>
+        <!-- Aerodynamic Glass Roof Canopy -->
+        <path d="M -17 4 Q -18 -9, -12 -14 Q 0 -17, 12 -14 Q 18 -9, 17 4 Q 0 8, -17 4 Z"
+              fill="url(#rover-canopy)" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="0.9"/>
+        <!-- Curved Specular Reflection on Glass Canopy -->
+        <path d="M -10 -11 Q 0 -13, 9 -10 L 5 -4 Q -2 -6, -8 -4 Z" fill="#FFFFFF" opacity="0.32"/>
+        <!-- Rear Tail-light Bars -->
+        <rect x="-21" y="10" width="9" height="2.4" rx="1.2" fill="#C9A879"/>
+        <rect x="12" y="10" width="9" height="2.4" rx="1.2" fill="#C9A879"/>
+        <!-- Roof Sensor / Vision Turret -->
+        <circle cx="0" cy="-11" r="4.8" fill="#445573" stroke="#76AA9E" stroke-width="1.2"/>
+        <circle cx="0" cy="-11" r="2.2" fill="#76AA9E"/>
       </g>
 
-      <rect x="36" y="34" width="126" height="21" rx="6.5" fill="#1F293B" fill-opacity="0.90" stroke="#3B4B65" stroke-width="0.8"/>
-      <circle cx="47" cy="44.5" r="2.8" fill="#8CA6D9"/>
-      <text x="56" y="48" class="mono" font-size="9" font-weight="600" fill="#9BA8BC">UDP · EAR · 30fps</text>
+      <!-- Floating Frosted Glass DMS Eye-Aspect-Ratio (EAR) Pill (Top Left) -->
+      <g transform="translate(34, 32)">
+        <rect x="0" y="0" width="124" height="28" rx="9" fill="#1F293B" fill-opacity="0.88" stroke="#3B4B65" stroke-width="0.85"/>
+        <!-- Minimalist Eye Landmark Icon -->
+        <path d="M 10 14 Q 17 8, 24 14 Q 17 20, 10 14 Z" fill="none" stroke="#8CA6D9" stroke-width="1.3"/>
+        <circle cx="17" cy="14" r="2.2" fill="#8CA6D9"/>
+        <text x="31" y="17.5" class="mono" font-size="8.5" font-weight="600" fill="#9BA8BC">EAR 0.31 · LKA</text>
+      </g>
 
-      <rect x="36" y="126" width="106" height="21" rx="6.5" fill="#1F293B" fill-opacity="0.90" stroke="#3B4B65" stroke-width="0.8"/>
-      <circle cx="47" cy="136.5" r="2.8" fill="#76AA9E"/>
-      <text x="56" y="140" class="mono" font-size="9" font-weight="600" fill="#9BA8BC">HC-SR04 OK</text>
+      <!-- Floating YOLOv8 Tag (Top Right) -->
+      <g transform="translate(290, 32)">
+        <rect x="0" y="0" width="112" height="28" rx="9" fill="#1F293B" fill-opacity="0.88" stroke="#3B4B65" stroke-width="0.85"/>
+        <circle cx="12" cy="14" r="2.6" fill="#C9A879"/>
+        <text x="21" y="17.5" class="mono" font-size="8.5" font-weight="600" fill="#C9A879">YOLOv8 · AEB</text>
+      </g>
+
+      <!-- Bottom-Left Hardware Tag -->
+      <rect x="34" y="138" width="108" height="21" rx="6.5" fill="#1F293B" fill-opacity="0.90" stroke="#3B4B65" stroke-width="0.8"/>
+      <circle cx="45" cy="148.5" r="2.6" fill="#76AA9E"/>
+      <text x="54" y="152" class="mono" font-size="8.5" font-weight="600" fill="#9BA8BC">UDP · HC-SR04</text>
     </g>
-    <rect x="24" y="22" width="392" height="134" rx="16" fill="none" stroke="#94A3B8" stroke-opacity="0.48" stroke-width="1"/>
+    <rect x="24" y="22" width="392" height="148" rx="16" fill="none" stroke="#94A3B8" stroke-opacity="0.48" stroke-width="1"/>
 
     <!-- Card Typography -->
-    <g transform="translate(26, 178)">
+    <g transform="translate(26, 192)">
       <text x="0" y="12" class="sans" font-size="11.5" font-weight="600" fill="#76AA9E">Edge-Compute &amp; Computer Vision</text>
       <text x="0" y="37" class="sans" font-size="19.5" font-weight="700" fill="#F1F5F9" letter-spacing="-0.4px">ADAS Autonomous Rover</text>
       <text x="0" y="60" class="sans" font-size="12.5" fill="#9BA8BC">MediaPipe EAR drowsiness detection, OpenCV lane assist,</text>
@@ -138,6 +184,6 @@
       </g>
     </g>
 
-    <rect x="8.6" y="6.6" width="422.8" height="294.8" rx="21.4" fill="none" stroke="url(#ad-border)" stroke-width="1.3"/>
+    <rect x="8.6" y="6.6" width="422.8" height="308.8" rx="21.4" fill="none" stroke="url(#ad-border)" stroke-width="1.3"/>
   </g>
 </svg>

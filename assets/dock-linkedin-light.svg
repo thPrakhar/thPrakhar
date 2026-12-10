@@ -9,13 +9,28 @@
     <filter id="dock-blur-linkedin" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="20"/>
     </filter>
+    <radialGradient id="dock-sphere-c" cx="32%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#445F99"/>
+      <stop offset="100%" stop-color="#7D95C4"/>
+    </radialGradient>
+    <radialGradient id="dock-sphere-s" cx="32%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#C2DFD7"/>
+      <stop offset="55%" stop-color="#3B6E62"/>
+      <stop offset="100%" stop-color="#588A7E"/>
+    </radialGradient>
+    <radialGradient id="dock-sphere-b" cx="32%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#E7D4BA"/>
+      <stop offset="55%" stop-color="#967343"/>
+      <stop offset="100%" stop-color="#A68454"/>
+    </radialGradient>
     <linearGradient id="dock-bg-linkedin" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.82"/>
       <stop offset="100%" stop-color="#F3F6FA" stop-opacity="0.78"/>
     </linearGradient>
     <linearGradient id="dock-border-linkedin" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
-      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0.70"/>
     </linearGradient>
   </defs>
 
@@ -24,20 +39,20 @@
   </g>
   <g clip-path="url(#dock-clip-linkedin)">
     <g filter="url(#dock-blur-linkedin)">
-      <circle cx="48" cy="34" r="42" fill="#B4D4CC" opacity="0.78"/>
+      <circle cx="48" cy="34" r="42" fill="#B2D4CB" opacity="0.78"/>
       <circle cx="242" cy="48" r="36" fill="#DCE4F0" opacity="0.65"/>
     </g>
     <rect x="8" y="6" width="277" height="60" rx="17" fill="url(#dock-bg-linkedin)"/>
     <line x1="24" y1="7" x2="269" y2="7" stroke="#FFFFFF" stroke-opacity="0.96" stroke-width="1"/>
     
               <g transform="translate(36, 37)">
-                <rect x="-18" y="-18" width="36" height="36" rx="11" fill="#E3F0EC" stroke="#98C0B5" stroke-opacity="0.7" stroke-width="1"/>
-                <rect x="-12" y="-12" width="24" height="24" rx="7" fill="#FFFFFF" fill-opacity="0.9" stroke="#FFFFFF" stroke-width="0.9"/>
-                <text x="0" y="4.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#3B6E62">in</text>
+                <circle cx="0" cy="0" r="18" fill="#E3F0EC" stroke="#98C0B5" stroke-opacity="0.7" stroke-width="1"/>
+                <circle cx="0" cy="0" r="11.5" fill="url(#dock-sphere-s)" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="0.8"/>
+                <text x="0" y="4.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">in</text>
               </g>
     <text x="64" y="33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">LinkedIn</text>
     <text x="64" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">Prakhar Dubey</text>
-    <text x="271" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#3B6E62">↗</text>
+    <text x="271" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#3B6E62">↗</text>
     <rect x="8.6" y="6.6" width="275.8" height="58.8" rx="16.4" fill="none" stroke="url(#dock-border-linkedin)" stroke-width="1.2"/>
   </g>
 </svg>

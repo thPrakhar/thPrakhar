@@ -4,14 +4,14 @@
       <rect x="8" y="6" width="864" height="56" rx="18"/>
     </clipPath>
     <filter id="ft-shadow" x="-6%" y="-18%" width="112%" height="146%">
-      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#000000" flood-opacity="0.42"/>
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
     </filter>
     <filter id="ft-blur" x="-30%" y="-60%" width="160%" height="220%">
       <feGaussianBlur stdDeviation="20"/>
     </filter>
     <linearGradient id="ft-glass" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1A2333" stop-opacity="0.80"/>
-      <stop offset="100%" stop-color="#131924" stop-opacity="0.76"/>
+      <stop offset="0%" stop-color="#1A2333" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#121823" stop-opacity="0.78"/>
     </linearGradient>
     <linearGradient id="ft-border" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.24"/>
@@ -26,7 +26,7 @@
   </defs>
 
   <g filter="url(#ft-shadow)">
-    <rect x="8" y="6" width="864" height="56" rx="18" fill="#131924" fill-opacity="0.35"/>
+    <rect x="8" y="6" width="864" height="56" rx="18" fill="#121823" fill-opacity="0.35"/>
   </g>
   <g clip-path="url(#ft-clip)">
     <g filter="url(#ft-blur)">

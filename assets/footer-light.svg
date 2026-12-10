@@ -10,12 +10,12 @@
       <feGaussianBlur stdDeviation="20"/>
     </filter>
     <linearGradient id="ft-glass" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.80"/>
-      <stop offset="100%" stop-color="#F3F6FA" stop-opacity="0.76"/>
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#F3F6FA" stop-opacity="0.78"/>
     </linearGradient>
     <linearGradient id="ft-border" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
-      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0.70"/>
     </linearGradient>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
@@ -30,8 +30,8 @@
   </g>
   <g clip-path="url(#ft-clip)">
     <g filter="url(#ft-blur)">
-      <circle cx="140" cy="34" r="62" fill="#B4D4CC" opacity="0.68"/>
-      <circle cx="740" cy="34" r="62" fill="#B5C7E8" opacity="0.68"/>
+      <circle cx="140" cy="34" r="62" fill="#B2D4CB" opacity="0.68"/>
+      <circle cx="740" cy="34" r="62" fill="#B6C9EA" opacity="0.68"/>
     </g>
     <rect x="8" y="6" width="864" height="56" rx="18" fill="url(#ft-glass)"/>
     <path d="M 32 34 Q 46 21, 60 34 T 88 34" fill="none" stroke="#CBD5E1" stroke-opacity="0.45" stroke-width="1.5"/>

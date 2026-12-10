@@ -1,20 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 310" width="440" height="310" role="img" aria-label="PulseFleet — Real-Time Car Health and Predictive Maintenance Digital Twin">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 324" width="440" height="324" role="img" aria-label="PulseFleet — Real-Time Car Health and Predictive Maintenance Digital Twin">
   <defs>
     <clipPath id="pf-clip">
-      <rect x="8" y="6" width="424" height="296" rx="22"/>
+      <rect x="8" y="6" width="424" height="310" rx="22"/>
     </clipPath>
     <clipPath id="pf-stage-clip">
-      <rect x="24" y="22" width="392" height="134" rx="16"/>
+      <rect x="24" y="22" width="392" height="148" rx="16"/>
     </clipPath>
     <filter id="pf-shadow" x="-8%" y="-10%" width="116%" height="126%">
-      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000000" flood-opacity="0.42"/>
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000000" flood-opacity="0.45"/>
     </filter>
     <filter id="pf-blur" x="-30%" y="-30%" width="160%" height="160%">
       <feGaussianBlur stdDeviation="28"/>
     </filter>
+    <filter id="pf-soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
     <linearGradient id="pf-glass" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#1A2333" stop-opacity="0.82"/>
-      <stop offset="100%" stop-color="#131924" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#121823" stop-opacity="0.78"/>
     </linearGradient>
     <linearGradient id="pf-border" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.24"/>
@@ -22,112 +25,152 @@
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.07"/>
     </linearGradient>
     <linearGradient id="pf-stage-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#243044" stop-opacity="0.76"/>
-      <stop offset="100%" stop-color="#171F2E" stop-opacity="0.60"/>
+      <stop offset="0%" stop-color="#222D40" stop-opacity="0.80"/>
+      <stop offset="100%" stop-color="#161E2D" stop-opacity="0.62"/>
     </linearGradient>
+    <linearGradient id="car-shell" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#445573" stop-opacity="0.92"/>
+      <stop offset="60%" stop-color="#2B374F" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#1B2333" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="car-glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#768FB8" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#1E2B42" stop-opacity="0.92"/>
+    </linearGradient>
+    <radialGradient id="engine-core" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#F4E5CE"/>
+      <stop offset="55%" stop-color="#C9A879"/>
+      <stop offset="100%" stop-color="#36291A"/>
+    </radialGradient>
     <linearGradient id="pf-area" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#8CA6D9" stop-opacity="0.24"/>
+      <stop offset="0%" stop-color="#8CA6D9" stop-opacity="0.28"/>
       <stop offset="100%" stop-color="#8CA6D9" stop-opacity="0.0"/>
     </linearGradient>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
       .mono { font-family: 'SF Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-      @keyframes packetMove {
-        0% { transform: translateX(0px); opacity: 0; }
-        12% { opacity: 1; }
-        88% { opacity: 1; }
-        100% { transform: translateX(264px); opacity: 0; }
-      }
-      @keyframes isoLift {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-4px); }
-      }
-      .pf-packet { animation: packetMove 3.8s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
-      .pf-iso-top { animation: isoLift 5.5s ease-in-out infinite; }
+      @keyframes hudFloat { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+      @keyframes corePulse { 0%, 100% { opacity: 0.72; } 50% { opacity: 1; } }
+      @keyframes signalDash { 0% { stroke-dashoffset: 36; } 100% { stroke-dashoffset: 0; } }
+      .pf-hud { animation: hudFloat 6s ease-in-out infinite; }
+      .pf-core-glow { animation: corePulse 3.2s ease-in-out infinite; }
+      .pf-leader { stroke-dasharray: 4 4; animation: signalDash 1.8s linear infinite; }
     </style>
   </defs>
 
   <g filter="url(#pf-shadow)">
-    <rect x="8" y="6" width="424" height="296" rx="22" fill="#131924" fill-opacity="0.35"/>
+    <rect x="8" y="6" width="424" height="310" rx="22" fill="#121823" fill-opacity="0.35"/>
   </g>
 
   <g clip-path="url(#pf-clip)">
     <g filter="url(#pf-blur)">
-      <circle cx="95" cy="65" r="98" fill="#2B4068" opacity="0.82"/>
-      <circle cx="350" cy="230" r="98" fill="#4A3926" opacity="0.74"/>
+      <circle cx="95" cy="70" r="102" fill="#2B4068" opacity="0.84"/>
+      <circle cx="350" cy="235" r="102" fill="#4A3926" opacity="0.76"/>
     </g>
 
-    <rect x="8" y="6" width="424" height="296" rx="22" fill="url(#pf-glass)"/>
+    <rect x="8" y="6" width="424" height="310" rx="22" fill="url(#pf-glass)"/>
     <line x1="34" y1="7.2" x2="406" y2="7.2" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="1"/>
 
-    <!-- Top Animated 3D Telemetry Stage -->
+    <!-- Top Sculpted 3D Vehicle Digital Twin Viewport -->
     <g clip-path="url(#pf-stage-clip)">
-      <rect x="24" y="22" width="392" height="134" rx="16" fill="url(#pf-stage-bg)"/>
-      <g stroke="#64748B" stroke-opacity="0.22" stroke-width="0.8">
-        <line x1="24" y1="56" x2="416" y2="56"/>
-        <line x1="24" y1="90" x2="416" y2="90"/>
-        <line x1="24" y1="124" x2="416" y2="124"/>
+      <rect x="24" y="22" width="392" height="148" rx="16" fill="url(#pf-stage-bg)"/>
+
+      <!-- Isometric Floor Grid Under Car -->
+      <g stroke="#64748B" stroke-opacity="0.22" stroke-width="0.75">
+        <line x1="24" y1="126" x2="215" y2="170"/>
+        <line x1="24" y1="100" x2="255" y2="154"/>
+        <line x1="160" y1="88" x2="24" y2="152"/>
+        <line x1="218" y1="98" x2="64" y2="170"/>
       </g>
 
-      <!-- Full Continuous Dual-Axis Powertrain Curves -->
-      <path d="M 24 128 C 68 124, 96 98, 146 102 C 194 106, 226 76, 274 82 C 322 88, 358 64, 416 68 L 416 156 L 24 156 Z" fill="url(#pf-area)"/>
-      <path id="pf-spline" d="M 24 128 C 68 124, 96 98, 146 102 C 194 106, 226 76, 274 82 C 322 88, 358 64, 416 68" fill="none" stroke="#8CA6D9" stroke-width="2.1" stroke-linecap="round"/>
-      <path d="M 24 112 C 88 108, 126 122, 184 110 C 242 98, 286 105, 342 90 C 374 82, 396 84, 416 80" fill="none" stroke="#C9A879" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.88"/>
+      <!-- Soft Contact Shadow Under Vehicle -->
+      <ellipse cx="110" cy="144" rx="74" ry="11" fill="#000000" opacity="0.22" filter="url(#pf-soft)"/>
 
-      <!-- Gliding Live Telemetry Tracer Bead along full curve -->
-      <g>
-        <circle cx="0" cy="0" r="6.5" fill="#8CA6D9" fill-opacity="0.24"/>
-        <circle cx="0" cy="0" r="3.4" fill="#8CA6D9" stroke="#FFFFFF" stroke-width="1.2"/>
-        <animateMotion dur="5.2s" repeatCount="indefinite">
-          <mpath href="#pf-spline"/>
-        </animateMotion>
+      <!-- Sculpted 3D Sedan Silhouette (Translucent Glass & Steel Body + Powertrain Cutaway) -->
+      <g transform="translate(26, 84) scale(0.92)">
+        <!-- Outer sculpted sedan body (facing left-downward isometric angle) -->
+        <path d="M 10 46 Q 10 34, 24 31 L 52 26 L 76 11 Q 84 6, 98 6 L 130 6 Q 144 6, 154 19 L 172 28 Q 182 32, 180 45 L 174 52 L 18 52 Z"
+              fill="url(#car-shell)" stroke="#FFFFFF" stroke-opacity="0.88" stroke-width="1.2"/>
+
+        <!-- Tinted Glass Canopy / Windows with Specular Sheen -->
+        <path d="M 58 26 L 79 12 Q 86 9, 98 9 L 128 9 Q 138 9, 146 19 L 154 27 Z"
+              fill="url(#car-glass)" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="0.9"/>
+        <path d="M 78 13 L 94 13 L 84 25 L 68 25 Z" fill="#FFFFFF" opacity="0.22"/>
+        <!-- B-pillar -->
+        <line x1="106" y1="9" x2="108" y2="27" stroke="#1B2333" stroke-width="2.2"/>
+
+        <!-- Translucent Engine Cutaway Thermal Core (under hood) -->
+        <g class="pf-core-glow">
+          <ellipse cx="42" cy="38" rx="18" ry="9" fill="#C9A879" opacity="0.24" filter="url(#pf-soft)"/>
+          <rect x="30" y="32" width="24" height="12" rx="4" fill="url(#engine-core)" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="0.8"/>
+          <path d="M 54 38 L 76 38 L 96 36" fill="none" stroke="#8CA6D9" stroke-width="1.4" stroke-opacity="0.75"/>
+          <circle cx="42" cy="38" r="2.6" fill="#F4E5CE"/>
+        </g>
+
+        <!-- Sculpted Character Beltline & Subtle Headlamp -->
+        <path d="M 22 36 Q 92 31, 168 35" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1"/>
+        <path d="M 10 38 Q 16 36, 22 38" fill="none" stroke="#C9A879" stroke-width="2.2" stroke-linecap="round"/>
+
+        <!-- Front & Rear 3D Wheels -->
+        <g transform="translate(42, 52)">
+          <circle cx="0" cy="0" r="11.5" fill="#0F172A" stroke="#445573" stroke-width="1.2"/>
+          <circle cx="0" cy="0" r="6" fill="#64748B" opacity="0.85"/>
+          <circle cx="0" cy="0" r="2.2" fill="#0F172A"/>
+        </g>
+        <g transform="translate(144, 52)">
+          <circle cx="0" cy="0" r="11.5" fill="#0F172A" stroke="#445573" stroke-width="1.2"/>
+          <circle cx="0" cy="0" r="6" fill="#64748B" opacity="0.85"/>
+          <circle cx="0" cy="0" r="2.2" fill="#0F172A"/>
+        </g>
       </g>
 
-      <!-- Miniature 3D Stacked Condense Twin Prism (bottom right of stage) -->
-      <g transform="translate(366, 130)">
-        <polygon points="0.0,-26.0 45.03,0.0 0.0,26.0 -45.03,0.0" fill="#2E3A4E" stroke="#4B6496" stroke-width="0.8"/>
-        <polygon points="-45.03,0.0 0.0,26.0 0.0,31.0 -45.03,5.0" fill="#1C2434" stroke="#4B6496" stroke-width="0.7"/>
-        <polygon points="0.0,26.0 45.03,0.0 45.03,5.0 0.0,31.0" fill="#131924" stroke="#4B6496" stroke-width="0.7"/>
-        <g transform="translate(0, -10)">
-          <g class="pf-iso-top">
-            <polygon points="0.0,-22.0 38.11,0.0 0.0,22.0 -38.11,0.0" fill="#3B4B66" fill-opacity="0.90" stroke="#FFFFFF" stroke-width="0.9"/>
-            <polygon points="-38.11,0.0 0.0,22.0 0.0,26.0 -38.11,4.0" fill="#24324E" fill-opacity="0.75" stroke="#4B6496" stroke-width="0.7"/>
-            <polygon points="0.0,22.0 38.11,0.0 38.11,4.0 0.0,26.0" fill="#1B2332" fill-opacity="0.75" stroke="#4B6496" stroke-width="0.7"/>
-            <circle cx="0" cy="0" r="2.8" fill="#76AA9E"/>
+      <!-- Live Telemetry Signal Leader from Engine Bay to Floating HUD -->
+      <path class="pf-leader" d="M 70 116 C 98 84, 144 74, 194 74" fill="none" stroke="#8CA6D9" stroke-width="1.4" stroke-opacity="0.85"/>
+      <circle cx="70" cy="116" r="3" fill="#C9A879" stroke="#FFFFFF" stroke-width="0.9"/>
+
+      <!-- Floating Frosted Glass Diagnostic HUD Screen (Right Side) -->
+      <g transform="translate(198, 34)">
+        <g class="pf-hud">
+          <rect x="0" y="0" width="206" height="106" rx="13" fill="#1F293B" fill-opacity="0.86" stroke="#FFFFFF" stroke-opacity="0.82" stroke-width="1.1"/>
+          <!-- Mini 4-Stage Pipeline Header Pills -->
+          <g transform="translate(10, 11)">
+            <rect x="0" y="0" width="38" height="16" rx="5" fill="#24324E" stroke="#4B6496" stroke-width="0.7"/>
+            <text x="19" y="11" text-anchor="middle" class="mono" font-size="7.5" font-weight="700" fill="#8CA6D9">CAN</text>
+            <rect x="44" y="0" width="46" height="16" rx="5" fill="#24324E" stroke="#4B6496" stroke-width="0.7"/>
+            <text x="67" y="11" text-anchor="middle" class="mono" font-size="7.5" font-weight="700" fill="#8CA6D9">GATE</text>
+            <rect x="96" y="0" width="44" height="16" rx="5" fill="#352A1E" stroke="#7E6442" stroke-width="0.7"/>
+            <text x="118" y="11" text-anchor="middle" class="mono" font-size="7.5" font-weight="700" fill="#C9A879">FMEA</text>
+            <rect x="146" y="0" width="40" height="16" rx="5" fill="#1C3731" stroke="#467267" stroke-width="0.7"/>
+            <text x="166" y="11" text-anchor="middle" class="mono" font-size="7.5" font-weight="700" fill="#76AA9E">GROQ</text>
           </g>
+
+          <!-- Chart Area inside Glass HUD -->
+          <g stroke="#64748B" stroke-opacity="0.22" stroke-width="0.7">
+            <line x1="12" y1="44" x2="194" y2="44"/>
+            <line x1="12" y1="64" x2="194" y2="64"/>
+            <line x1="12" y1="84" x2="194" y2="84"/>
+          </g>
+          <path d="M 14 76 C 38 74, 54 54, 78 56 C 102 58, 120 36, 146 40 C 166 43, 180 30, 192 32 L 194 88 L 18 88 Z" fill="url(#pf-area)"/>
+          <path id="pf-spline" d="M 14 76 C 38 74, 54 54, 78 56 C 102 58, 120 36, 146 40 C 166 43, 180 30, 192 32" fill="none" stroke="#8CA6D9" stroke-width="2" stroke-linecap="round"/>
+          <path d="M 18 68 C 52 66, 76 74, 108 66 C 140 58, 170 62, 194 52" fill="none" stroke="#C9A879" stroke-width="1.4" stroke-dasharray="3 3" opacity="0.88"/>
+          <g>
+            <circle cx="0" cy="0" r="5" fill="#8CA6D9" fill-opacity="0.26"/>
+            <circle cx="0" cy="0" r="2.8" fill="#8CA6D9" stroke="#FFFFFF" stroke-width="1"/>
+            <animateMotion dur="4.6s" repeatCount="indefinite"><mpath href="#pf-spline"/></animateMotion>
+          </g>
+          <text x="12" y="98" class="mono" font-size="8" font-weight="600" fill="#728299">J1939 · VIN-8820 · PLAUSIBLE</text>
         </g>
       </g>
 
-      <!-- 4-Stage Condense Pipeline Rail -->
-      <g transform="translate(62, 46)">
-        <line x1="20" y1="0" x2="296" y2="0" stroke="#94A3B8" stroke-opacity="0.52" stroke-width="1.4"/>
-        <circle class="pf-packet" cx="24" cy="0" r="3.3" fill="#76AA9E"/>
-        <g transform="translate(18, 0)">
-          <rect x="-20" y="-11" width="40" height="22" rx="7" fill="#1F293B" fill-opacity="0.94" stroke="#4B6496" stroke-width="1"/>
-          <text x="0" y="3.5" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#F1F5F9">CAN</text>
-        </g>
-        <g transform="translate(110, 0)">
-          <rect x="-27" y="-11" width="54" height="22" rx="7" fill="#1F293B" fill-opacity="0.94" stroke="#4B6496" stroke-width="1"/>
-          <text x="0" y="3.5" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#F1F5F9">REFINER</text>
-        </g>
-        <g transform="translate(204, 0)">
-          <rect x="-23" y="-11" width="46" height="22" rx="7" fill="#1F293B" fill-opacity="0.94" stroke="#7E6442" stroke-width="1"/>
-          <text x="0" y="3.5" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#C9A879">FMEA</text>
-        </g>
-        <g transform="translate(296, 0)">
-          <rect x="-24" y="-11" width="48" height="22" rx="7" fill="#1C3731" stroke="#467267" stroke-width="1.1"/>
-          <text x="0" y="3.5" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#76AA9E">GROQ</text>
-        </g>
-      </g>
-
-      <rect x="36" y="126" width="142" height="21" rx="6.5" fill="#1F293B" fill-opacity="0.90" stroke="#3B4B65" stroke-width="0.8"/>
-      <circle cx="47" cy="136.5" r="2.8" fill="#76AA9E"/>
-      <text x="56" y="140" class="mono" font-size="9" font-weight="600" fill="#9BA8BC">J1939 · 4-Stage Twin</text>
+      <!-- Top-Left Badge -->
+      <rect x="36" y="34" width="126" height="20" rx="6.5" fill="#1F293B" fill-opacity="0.90" stroke="#3B4B65" stroke-width="0.8"/>
+      <circle cx="46" cy="44" r="2.6" fill="#76AA9E"/>
+      <text x="55" y="47.5" class="mono" font-size="8.5" font-weight="600" fill="#9BA8BC">Kafka · 4-Stage Twin</text>
     </g>
-    <rect x="24" y="22" width="392" height="134" rx="16" fill="none" stroke="#94A3B8" stroke-opacity="0.48" stroke-width="1"/>
+    <rect x="24" y="22" width="392" height="148" rx="16" fill="none" stroke="#94A3B8" stroke-opacity="0.48" stroke-width="1"/>
 
     <!-- Card Typography -->
-    <g transform="translate(26, 178)">
+    <g transform="translate(26, 192)">
       <text x="0" y="12" class="sans" font-size="11.5" font-weight="600" fill="#8CA6D9">Configure 2026 Hackathon · Condense × Bosch MPS</text>
       <text x="0" y="37" class="sans" font-size="19.5" font-weight="700" fill="#F1F5F9" letter-spacing="-0.4px">PulseFleet — Car Health Twin</text>
       <text x="0" y="60" class="sans" font-size="12.5" fill="#9BA8BC">Real-time CAN telemetry pipeline with Liar-Sensor plausibility</text>
@@ -150,6 +193,6 @@
       </g>
     </g>
 
-    <rect x="8.6" y="6.6" width="422.8" height="294.8" rx="21.4" fill="none" stroke="url(#pf-border)" stroke-width="1.3"/>
+    <rect x="8.6" y="6.6" width="422.8" height="308.8" rx="21.4" fill="none" stroke="url(#pf-border)" stroke-width="1.3"/>
   </g>
 </svg>
