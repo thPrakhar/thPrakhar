@@ -9,6 +9,10 @@
     <filter id="st-blur" x="-30%" y="-30%" width="160%" height="160%">
       <feGaussianBlur stdDeviation="32"/>
     </filter>
+    <filter id="grain-st" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.78" numOctaves="2" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.65  0 0 0 0 0.72  0 0 0 0 0.85  0 0 0 0.045 0"/>
+    </filter>
     <radialGradient id="st-sphere-c" cx="32%" cy="28%" r="70%">
       <stop offset="0%" stop-color="#DCE7FA"/>
       <stop offset="52%" stop-color="#8CA6D9"/>
@@ -58,9 +62,9 @@
     </g>
 
     <rect x="8" y="8" width="864" height="246" rx="24" fill="url(#st-glass)"/>
+    <rect x="8" y="8" width="864" height="246" rx="24" filter="url(#grain-st)"/>
     <line x1="36" y1="9.2" x2="844" y2="9.2" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="1.1"/>
 
-    <!-- Pillar 1: 3D Graph Lens Sculpture -->
     <g transform="translate(26, 28)">
       <rect x="0" y="0" width="264" height="206" rx="18" fill="url(#st-inner)" stroke="#94A3B8" stroke-opacity="0.50" stroke-width="1"/>
       <g transform="translate(42, 43)">
@@ -82,7 +86,6 @@
       <g transform="translate(20, 136)"><rect x="0" y="0" width="54" height="24" rx="8" fill="#1F293B" fill-opacity="0.90" stroke="#4B6496" stroke-opacity="0.7" stroke-width="0.9"/><text x="27.0" y="15.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">Java</text><rect x="62" y="0" width="104" height="24" rx="8" fill="#1F293B" fill-opacity="0.90" stroke="#4B6496" stroke-opacity="0.7" stroke-width="0.9"/><text x="114.0" y="15.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">Data Structures</text><rect x="0" y="32" width="82" height="24" rx="8" fill="#1F293B" fill-opacity="0.90" stroke="#4B6496" stroke-opacity="0.7" stroke-width="0.9"/><text x="41.0" y="47.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">Algorithms</text><rect x="90" y="32" width="76" height="24" rx="8" fill="#1F293B" fill-opacity="0.90" stroke="#4B6496" stroke-opacity="0.7" stroke-width="0.9"/><text x="128.0" y="47.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">LeetCode</text></g>
     </g>
 
-    <!-- Pillar 2: 3D Optical Glass Lens Sculpture -->
     <g transform="translate(308, 28)">
       <rect x="0" y="0" width="264" height="206" rx="18" fill="url(#st-inner)" stroke="#94A3B8" stroke-opacity="0.50" stroke-width="1"/>
       <g transform="translate(42, 43)">
@@ -102,7 +105,6 @@
       <g transform="translate(20, 136)"><rect x="0" y="0" width="64" height="24" rx="8" fill="#1F293B" fill-opacity="0.90" stroke="#7E6442" stroke-opacity="0.7" stroke-width="0.9"/><text x="32.0" y="15.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">Python</text><rect x="72" y="0" width="68" height="24" rx="8" fill="#1F293B" fill-opacity="0.90" stroke="#7E6442" stroke-opacity="0.7" stroke-width="0.9"/><text x="106.0" y="15.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">OpenCV</text><rect x="148" y="0" width="68" height="24" rx="8" fill="#1F293B" fill-opacity="0.90" stroke="#7E6442" stroke-opacity="0.7" stroke-width="0.9"/><text x="182.0" y="15.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">YOLOv8</text><rect x="0" y="32" width="82" height="24" rx="8" fill="#1F293B" fill-opacity="0.90" stroke="#7E6442" stroke-opacity="0.7" stroke-width="0.9"/><text x="41.0" y="47.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">MediaPipe</text><rect x="90" y="32" width="76" height="24" rx="8" fill="#1F293B" fill-opacity="0.90" stroke="#7E6442" stroke-opacity="0.7" stroke-width="0.9"/><text x="128.0" y="47.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F1F5F9">Groq LLM</text></g>
     </g>
 
-    <!-- Pillar 3: 3D Telemetry Node & Signal Dome -->
     <g transform="translate(590, 28)">
       <rect x="0" y="0" width="264" height="206" rx="18" fill="url(#st-inner)" stroke="#94A3B8" stroke-opacity="0.50" stroke-width="1"/>
       <g transform="translate(42, 43)">

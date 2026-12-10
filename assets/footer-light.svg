@@ -9,6 +9,10 @@
     <filter id="ft-blur" x="-30%" y="-60%" width="160%" height="220%">
       <feGaussianBlur stdDeviation="20"/>
     </filter>
+    <filter id="grain-ft" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.78" numOctaves="2" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.65  0 0 0 0 0.72  0 0 0 0 0.85  0 0 0 0.032 0"/>
+    </filter>
     <linearGradient id="ft-glass" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.82"/>
       <stop offset="100%" stop-color="#F3F6FA" stop-opacity="0.78"/>
@@ -34,6 +38,7 @@
       <circle cx="740" cy="34" r="62" fill="#B6C9EA" opacity="0.68"/>
     </g>
     <rect x="8" y="6" width="864" height="56" rx="18" fill="url(#ft-glass)"/>
+    <rect x="8" y="6" width="864" height="56" rx="18" filter="url(#grain-ft)"/>
     <path d="M 32 34 Q 46 21, 60 34 T 88 34" fill="none" stroke="#CBD5E1" stroke-opacity="0.45" stroke-width="1.5"/>
     <path class="ft-wave" d="M 32 34 Q 46 21, 60 34 T 88 34" fill="none" stroke="#3B6E62" stroke-width="1.7" stroke-linecap="round"/>
 
