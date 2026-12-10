@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 202 58" width="202" height="58" role="img" aria-label="Repositories — GitHub · thPrakhar">
+  <defs>
+    <clipPath id="pill-clip-repos">
+      <rect x="4" y="4" width="194" height="50" rx="15"/>
+    </clipPath>
+    <filter id="pill-shadow-repos" x="-10%" y="-20%" width="120%" height="150%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#1E293B" flood-opacity="0.10"/>
+    </filter>
+    <filter id="pill-blur-repos" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <linearGradient id="pill-bg-repos" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#F3F6FA" stop-opacity="0.78"/>
+    </linearGradient>
+    <linearGradient id="pill-border-repos" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0.65"/>
+    </linearGradient>
+  </defs>
+
+  <g filter="url(#pill-shadow-repos)">
+    <rect x="4" y="4" width="194" height="50" rx="15" fill="#F3F6FA" fill-opacity="0.35"/>
+  </g>
+  <g clip-path="url(#pill-clip-repos)">
+    <g filter="url(#pill-blur-repos)">
+      <circle cx="38" cy="24" r="34" fill="#B7C8E8" opacity="0.75"/>
+      <circle cx="170" cy="40" r="28" fill="#DCE3EE" opacity="0.65"/>
+    </g>
+    <rect x="4" y="4" width="194" height="50" rx="15" fill="url(#pill-bg-repos)"/>
+    
+              <g transform="translate(24, 29)">
+                <rect x="-11" y="-11" width="22" height="22" rx="7" fill="#E8EEF8" stroke="#4A659E" stroke-opacity="0.55" stroke-width="1.1"/>
+                <polygon points="0,-6 6,-2.5 0,1 -6,-2.5" fill="#4A659E" fill-opacity="0.88"/>
+                <polygon points="-6,-2.5 0,1 0,6.5 -6,3" fill="#4A659E" fill-opacity="0.55"/>
+                <polygon points="6,-2.5 0,1 0,6.5 6,3" fill="#4A659E" fill-opacity="0.72"/>
+              </g>
+    <text x="45" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Repositories</text>
+    <text x="45" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#475569">GitHub · thPrakhar</text>
+    <path d="M 179 24 L 184 29 L 179 34" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="4.6" y="4.6" width="192.8" height="48.8" rx="14.4" fill="none" stroke="url(#pill-border-repos)" stroke-width="1.2"/>
+  </g>
+</svg>

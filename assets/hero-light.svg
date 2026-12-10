@@ -1,0 +1,257 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="880" height="340" role="img" aria-label="Prakhar Dubey — CS Undergrad at VIT-AP, Java and DSA, Python AI/ML and Edge Telemetry">
+  <defs>
+    <clipPath id="hero-clip">
+      <rect x="16" y="14" width="848" height="312" rx="28" ry="28"/>
+    </clipPath>
+
+    <filter id="card-shadow" x="-8%" y="-10%" width="116%" height="128%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#1E293B" flood-opacity="0.10"/>
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1E293B" flood-opacity="0.10"/>
+    </filter>
+
+    <filter id="ambient-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="36"/>
+    </filter>
+
+    <filter id="soft-blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+
+    <linearGradient id="glass-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#F3F6FA" stop-opacity="0.78"/>
+    </linearGradient>
+
+    <linearGradient id="glass-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="48%" stop-color="#CBD5E1" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#94A3B8" stop-opacity="0.38"/>
+    </linearGradient>
+
+    <linearGradient id="sheen-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="inner-panel-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#EEF2F7" stop-opacity="0.68"/>
+    </linearGradient>
+
+    <linearGradient id="iso-top-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#E8EFF9" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="iso-left-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D7E1F1" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#BFCDE5" stop-opacity="0.78"/>
+    </linearGradient>
+    <linearGradient id="iso-right-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C3CFE2" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#9FB1CF" stop-opacity="0.80"/>
+    </linearGradient>
+
+    <linearGradient id="slate-top-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5EBF4" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#CBD5E4" stop-opacity="0.70"/>
+    </linearGradient>
+
+    <linearGradient id="orbit-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4A659E" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#9A7848" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#3E7065" stop-opacity="0.60"/>
+    </linearGradient>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SF Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+      @keyframes floatSlow {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-6px); }
+      }
+      @keyframes floatMid {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-9px); }
+      }
+      @keyframes floatHigh {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-12px); }
+      }
+      @keyframes shadowPulse {
+        0%, 100% { transform: scale(1); opacity: 0.28; }
+        50% { transform: scale(0.90); opacity: 0.16; }
+      }
+      @keyframes sheenSweep {
+        0% { transform: translateX(-420px) skewX(-22deg); }
+        35%, 100% { transform: translateX(1060px) skewX(-22deg); }
+      }
+      @keyframes pulseRing {
+        0% { r: 4; opacity: 0.65; }
+        75%, 100% { r: 10; opacity: 0; }
+      }
+      .slab-1 { animation: floatSlow 7s ease-in-out infinite; }
+      .slab-2 { animation: floatMid 7s ease-in-out -1.1s infinite; }
+      .prism-core { animation: floatHigh 7s ease-in-out -2.2s infinite; }
+      .floor-shadow { transform-origin: 682px 248px; animation: shadowPulse 7s ease-in-out infinite; }
+      .sheen-bar { animation: sheenSweep 11s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+      .status-ring { animation: pulseRing 2.8s cubic-bezier(0.2, 0.8, 0.3, 1) infinite; }
+    </style>
+  </defs>
+
+  <!-- Main Glass Monolith Container -->
+  <g filter="url(#card-shadow)">
+    <!-- Base opaque-ish backing to stabilize blur -->
+    <rect x="16" y="14" width="848" height="312" rx="28" fill="#F3F6FA" fill-opacity="0.35"/>
+  </g>
+
+  <!-- Clipped Interior: Ambient Refractions + Glass + Typography + 3D Sculpture -->
+  <g clip-path="url(#hero-clip)">
+    <!-- Ambient Mineral Spheres (blurred softly behind frosted surface) -->
+    <g filter="url(#ambient-blur)">
+      <circle cx="145" cy="95" r="135" fill="#B7C8E8" opacity="0.85">
+        <animate attributeName="cx" values="145;190;145" dur="16s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="95;125;95" dur="16s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="470" cy="250" r="145" fill="#E6D5BE" opacity="0.78">
+        <animate attributeName="cx" values="470;430;470" dur="19s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="250;220;250" dur="19s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="710" cy="115" r="150" fill="#BAD5CE" opacity="0.82">
+        <animate attributeName="cx" values="710;675;710" dur="15s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="115;145;115" dur="15s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="740" cy="260" r="120" fill="#B7C8E8" opacity="0.72">
+        <animate attributeName="r" values="120;138;120" dur="13s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Frosted Glass Surface -->
+    <rect x="16" y="14" width="848" height="312" rx="28" fill="url(#glass-fill)"/>
+
+    <!-- Subtle Architectural Isometric Background Grid on Right Half -->
+    <g opacity="0.18" stroke="#94A3B8" stroke-width="0.75">
+      <line x1="510" y1="30" x2="860" y2="232"/>
+      <line x1="510" y1="90" x2="860" y2="292"/>
+      <line x1="510" y1="150" x2="830" y2="335"/>
+      <line x1="860" y1="50" x2="510" y2="252"/>
+      <line x1="860" y1="110" x2="510" y2="312"/>
+      <line x1="860" y1="170" x2="585" y2="330"/>
+    </g>
+
+    <!-- Subtle Diagonal Glass Specular Sheen -->
+    <rect class="sheen-bar" x="0" y="0" width="160" height="360" fill="url(#sheen-grad)"/>
+
+    <!-- Top Inner Specular Rim Line -->
+    <line x1="48" y1="15.2" x2="832" y2="15.2" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="1.2"/>
+
+    <!-- LEFT EDITORIAL CONTENT -->
+    <g transform="translate(52, 48)">
+      <!-- Live Breathing Status Capsule -->
+      <rect x="0" y="0" width="326" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.78" stroke="#CBD5E1" stroke-width="1"/>
+      <circle class="status-ring" cx="18" cy="15" r="4" fill="none" stroke="#3E7065" stroke-width="1.3"/>
+      <circle cx="18" cy="15" r="3.6" fill="#3E7065"/>
+      <text x="32" y="19.5" class="sans" font-size="12" font-weight="600" fill="#475569" letter-spacing="0.1px">VIT-AP University · CS Undergrad · @thPrakhar</text>
+
+      <!-- Name & Role -->
+      <text x="0" y="84" class="sans" font-size="42" font-weight="700" fill="#0F172A" letter-spacing="-1.2px">Prakhar Dubey</text>
+
+      <!-- Clean Two-Line Bio Statement -->
+      <text x="0" y="122" class="sans" font-size="15.5" font-weight="400" fill="#475569">Problem-solving with <tspan font-weight="600" fill="#0F172A">Java &amp; DSA</tspan> — engineering real-world systems</text>
+      <text x="0" y="146" class="sans" font-size="15.5" font-weight="400" fill="#475569">across <tspan font-weight="600" fill="#0F172A">Python AI/ML</tspan>, computer vision, and streaming telemetry.</text>
+
+      <!-- Subtle Divider Hairline -->
+      <line x1="0" y1="176" x2="395" y2="176" stroke="#CBD5E1" stroke-opacity="0.35" stroke-width="1"/>
+
+      <!-- 3 Frosted Glass Focus Pills -->
+      <g transform="translate(0, 198)">
+        <rect x="0" y="0" width="124" height="32" rx="10" fill="#F1F5F9" fill-opacity="0.85" stroke="#9FB3D9" stroke-opacity="0.7" stroke-width="1"/>
+        <circle cx="15" cy="16" r="3.5" fill="#4A659E"/>
+        <text x="27" y="20" class="sans" font-size="12.5" font-weight="600" fill="#0F172A">Java &amp; DSA</text>
+
+        <rect x="134" y="0" width="136" height="32" rx="10" fill="#F1F5F9" fill-opacity="0.85" stroke="#D4BF9E" stroke-opacity="0.7" stroke-width="1"/>
+        <circle cx="149" cy="16" r="3.5" fill="#9A7848"/>
+        <text x="161" y="20" class="sans" font-size="12.5" font-weight="600" fill="#0F172A">Vision &amp; AI/ML</text>
+
+        <rect x="280" y="0" width="136" height="32" rx="10" fill="#F1F5F9" fill-opacity="0.85" stroke="#9CC2B8" stroke-opacity="0.7" stroke-width="1"/>
+        <circle cx="295" cy="16" r="3.5" fill="#3E7065"/>
+        <text x="307" y="20" class="sans" font-size="12.5" font-weight="600" fill="#0F172A">Edge Telemetry</text>
+      </g>
+    </g>
+
+    <!-- RIGHT 3D KINETIC GLASS & MINERAL SCULPTURE -->
+    <!-- Soft Ground Cast Shadow -->
+    <g class="floor-shadow">
+      <ellipse cx="682" cy="248" rx="92" ry="38" fill="#1E293B" filter="url(#soft-blur)"/>
+    </g>
+
+    <!-- Back Orbital Ring Segment -->
+    <g transform="translate(682, 166) rotate(-14)">
+      <ellipse cx="0" cy="0" rx="112" ry="54" fill="none" stroke="url(#orbit-grad)" stroke-width="1.25" stroke-dasharray="4 5" opacity="0.75"/>
+    </g>
+
+    <!-- Bottom 3D Isometric Architectural Base Slab -->
+    <g class="slab-1">
+      <g transform="translate(682, 206)">
+        <polygon points="0.0,-72.0 124.71,0.0 0.0,72.0 -124.71,0.0" fill="url(#slate-top-grad)" stroke="#CBD5E1" stroke-opacity="0.55" stroke-width="1"/>
+        <polygon points="-124.71,0.0 0.0,72.0 0.0,85.0 -124.71,13.0" fill="url(#iso-left-grad)" stroke="#CBD5E1" stroke-opacity="0.4" stroke-width="0.9"/>
+        <polygon points="0.0,72.0 124.71,0.0 124.71,13.0 0.0,85.0" fill="url(#iso-right-grad)" stroke="#CBD5E1" stroke-opacity="0.4" stroke-width="0.9"/>
+        <path d="M -124.71 0.0 L 0.0 -72.0 L 124.71 0.0" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.2"/>
+        <!-- Subtle architectural circuit trace etched into top face -->
+        <path d="M -26 -2 L 0 13 L 26 -2 M 0 -17 L 0 13" fill="none" stroke="#4A659E" stroke-opacity="0.45" stroke-width="1.2"/>
+      </g>
+    </g>
+
+    <!-- Middle 3D Frosted Glass Floating Layer -->
+    <g class="slab-2">
+      <g transform="translate(682, 166)">
+        <polygon points="0.0,-56.0 96.99,0.0 0.0,56.0 -96.99,0.0" fill="url(#iso-top-grad)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.15"/>
+        <polygon points="-96.99,0.0 0.0,56.0 0.0,67.0 -96.99,11.0" fill="#E8EEF8" fill-opacity="0.65" stroke="#9FB3D9" stroke-opacity="0.55" stroke-width="0.9"/>
+        <polygon points="0.0,56.0 96.99,0.0 96.99,11.0 0.0,67.0" fill="#C3CFE2" fill-opacity="0.68" stroke="#9FB3D9" stroke-opacity="0.55" stroke-width="0.9"/>
+        <path d="M -96.99 0.0 L 0.0 -56.0 L 96.99 0.0" fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.4"/>
+        <!-- Inner recessed telemetry ring on glass top face -->
+        <ellipse cx="0" cy="0" rx="28" ry="16" fill="none" stroke="#9A7848" stroke-opacity="0.65" stroke-width="1.2"/>
+      </g>
+    </g>
+
+    <!-- Top 3D Isometric Faceted Prism / Cube Core -->
+    <g class="prism-core">
+      <g transform="translate(682, 114)">
+        <!-- Subtle ambient halo behind prism -->
+        <circle cx="0" cy="8" r="34" fill="#4A659E" opacity="0.16" filter="url(#soft-blur)"/>
+        <!-- 3D Cube / Prism faces -->
+        <polygon points="0.0,-26.0 45.03,0.0 0.0,26.0 -45.03,0.0" fill="#F8FAFC" fill-opacity="0.92" stroke="#FFFFFF" stroke-width="1.1"/>
+        <polygon points="-45.03,0.0 0.0,26.0 0.0,52.0 -45.03,26.0" fill="#DCE6F5" fill-opacity="0.88" stroke="#9FB3D9" stroke-opacity="0.65" stroke-width="0.9"/>
+        <polygon points="0.0,26.0 45.03,0.0 45.03,26.0 0.0,52.0" fill="#B3C4E0" fill-opacity="0.92" stroke="#9FB3D9" stroke-opacity="0.65" stroke-width="0.9"/>
+        <!-- Subtle warm bronze bevel accent facet on top -->
+        <polygon points="0,-13 22.5,0 0,13" fill="#DFCEB6" fill-opacity="0.28"/>
+        <path d="M -45.03 0.0 L 0.0 26.0 L 45.03 0.0" fill="none" stroke="#FFFFFF" stroke-opacity="0.90" stroke-width="1.4"/>
+        <path d="M 0.0 26.0 L 0.0 52.0" fill="none" stroke="#FFFFFF" stroke-opacity="0.75" stroke-width="1.1"/>
+      </g>
+    </g>
+
+    <!-- Foreground Tilted Orbital Ring & Animated Mineral Satellites -->
+    <g transform="translate(682, 160) rotate(16)">
+      <ellipse cx="0" cy="0" rx="108" ry="42" fill="none" stroke="url(#orbit-grad)" stroke-width="1.35"/>
+      <path id="orbit-path-main" d="M -108,0 A 108,42 0 1,1 108,0 A 108,42 0 1,1 -108,0" fill="none"/>
+      <!-- Satellite 1 (Cobalt Mineral Bead) -->
+      <g>
+        <circle cx="0" cy="0" r="5" fill="#4A659E" stroke="#FFFFFF" stroke-width="1.2"/>
+        <animateMotion dur="12s" repeatCount="indefinite">
+          <mpath href="#orbit-path-main"/>
+        </animateMotion>
+      </g>
+      <!-- Satellite 2 (Brushed Bronze Bead, opposite phase) -->
+      <g>
+        <circle cx="0" cy="0" r="4" fill="#9A7848" stroke="#FFFFFF" stroke-width="1.1"/>
+        <animateMotion dur="12s" begin="-6s" repeatCount="indefinite">
+          <mpath href="#orbit-path-main"/>
+        </animateMotion>
+      </g>
+    </g>
+
+    <!-- Outer Frosted Glass Border -->
+    <rect x="16.5" y="14.5" width="847" height="311" rx="27.5" fill="none" stroke="url(#glass-border)" stroke-width="1.4"/>
+  </g>
+</svg>
